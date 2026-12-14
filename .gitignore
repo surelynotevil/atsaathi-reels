@@ -1,0 +1,5 @@
+node_modules/
+out/
+motion/public/audio/*.wav
+media/
+__pycache__/

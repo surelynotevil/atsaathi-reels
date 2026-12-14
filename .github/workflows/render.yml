@@ -1,0 +1,52 @@
+name: Render Reels
+
+# Renders every Reel dated today .. +9 days (IST) that isn't hosted yet or whose script/renderer changed,
+# then hosts them on the `media` branch with manifest.json. Public repo: GitHub Actions minutes are free.
+# The private atsaathi repo's posting job reads media/manifest.json and publishes each slot.
+on:
+  schedule:
+    - cron: "17 20 * * *"   # 01:47 IST daily
+  push:
+    branches: [main]
+    paths: ["content/**", "motion/src/**", "tools/**", ".github/workflows/render.yml"]
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Only these Reel ids (comma list), blank = the next 10 days"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22", cache: npm, cache-dependency-path: motion/package-lock.json }
+      - run: npm ci --prefix motion
+      - name: Current hosted Reels
+        run: git clone -q --depth 1 -b media "https://github.com/${GITHUB_REPOSITORY}" media || mkdir -p media
+      - name: Render
+        env:
+          GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+          MANIFEST: media/manifest.json
+        run: |
+          test -n "$GOOGLE_TTS_KEY" || { echo "GOOGLE_TTS_KEY secret is missing (Settings > Secrets and variables > Actions)"; exit 1; }
+          export CHROME_PATH="$(command -v google-chrome || true)"
+          if [ -n "${{ inputs.ids }}" ]; then python3 tools/render.py --ids "${{ inputs.ids }}";
+          else python3 tools/render.py --from "$(TZ=Asia/Kolkata date +%F)" --days 10; fi
+      - name: Host on the media branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 tools/publish_media.py media
+          if git -C media rev-parse -q --verify media >/dev/null; then
+            git -C media push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}" media
+          fi

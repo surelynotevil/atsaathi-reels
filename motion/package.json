@@ -1,0 +1,14 @@
+{
+  "name": "atsaathi-motion",
+  "private": true,
+  "description": "Animated Reels for ATSaathi (Remotion). Rendered by tools/render.py via render.mjs.",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/poppins": "5.1.0",
+    "@remotion/bundler": "4.0.380",
+    "@remotion/renderer": "4.0.380",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.380"
+  }
+}

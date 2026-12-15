@@ -1360,5 +1360,1742 @@
    "scoreTo": 76
   },
   "caption": "Coming back after a career break? Show you're current, and bring back your numbers.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2026-12-27-0847",
+  "date": "2026-12-27",
+  "slot": "0847",
+  "design": "myth",
+  "hook": "Fancy design?|Keep it plain",
+  "lines": [
+   {
+    "t": "A fancy resume design can cost you the interview.",
+    "beat": "hook"
+   },
+   {
+    "t": "Myth: Icons and graphics make a resume stand out",
+    "beat": "myth"
+   },
+   {
+    "t": "Icons, text boxes and graphics look creative to a person."
+   },
+   {
+    "t": "Many ATS skip or scramble anything that is not plain text."
+   },
+   {
+    "t": "Fact: Plain text is read most reliably",
+    "beat": "fact"
+   },
+   {
+    "t": "A phone icon can make your number disappear."
+   },
+   {
+    "t": "A text box can push your whole skills list out of order."
+   },
+   {
+    "t": "Do this: plain font, standard headings, no graphics",
+    "beat": "tip"
+   }
+  ],
+  "data": {
+   "myth": "Icons and graphics make a resume stand out",
+   "fact": "Plain text is read most reliably",
+   "tip": "plain font, standard headings, no graphics"
+  },
+  "caption": "Icons, text boxes and graphics can confuse resume software. A plain, clean layout is read most reliably.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2026-12-27-1317",
+  "date": "2026-12-27",
+  "slot": "1317",
+  "design": "six",
+  "hook": "Short bullets|win",
+  "lines": [
+   {
+    "t": "Recruiters don't read long paragraphs. They skim.",
+    "beat": "hook"
+   },
+   {
+    "t": "Start the clock. A recruiter is skimming your job history.",
+    "beat": "timer"
+   },
+   {
+    "t": "In those six seconds, a recruiter looks at only a few things."
+   },
+   {
+    "t": "Short bullets with a number in them are the part that gets noticed.",
+    "beat": "hl"
+   },
+   {
+    "t": "A five-line paragraph under a job is usually skipped."
+   },
+   {
+    "t": "Long blocks of text hide your best achievements.",
+    "beat": "weak"
+   },
+   {
+    "t": "Keep each bullet to one or two lines."
+   },
+   {
+    "t": "Start with what you did, and end with the result."
+   }
+  ],
+  "data": {
+   "title": "Short bullets",
+   "highlight": [
+    "numbers",
+    "titles"
+   ],
+   "weak": [
+    "summary"
+   ]
+  },
+  "caption": "Keep bullets to one or two lines, and put a number in them. Long paragraphs get skipped.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2026-12-27-1847",
+  "date": "2026-12-27",
+  "slot": "1847",
+  "design": "scan",
+  "hook": "Digital marketer?|Scan this",
+  "lines": [
+   {
+    "t": "Digital marketers, your resume may be missing the exact tools recruiters search for.",
+    "beat": "hook"
+   },
+   {
+    "t": "Let's scan a real digital marketer resume against a typical job description."
+   },
+   {
+    "t": "It has SEO, Social media and Content. Good.",
+    "beat": "found"
+   },
+   {
+    "t": "But it is missing Google Analytics, Google Ads and Campaign ROI.",
+    "beat": "missing"
+   },
+   {
+    "t": "Job posts name the tools: Google Analytics and Google Ads, not just 'digital marketing'."
+   },
+   {
+    "t": "Add the tool, what you did with it, and one result you can prove."
+   },
+   {
+    "t": "Add the missing skills you really have, in the job's exact words, and the match goes from 48 to 82 percent.",
+    "beat": "score"
+   }
+  ],
+  "data": {
+   "role": "Digital marketer",
+   "found": [
+    "SEO",
+    "Social media",
+    "Content"
+   ],
+   "missing": [
+    "Google Analytics",
+    "Google Ads",
+    "Campaign ROI"
+   ],
+   "scoreFrom": 48,
+   "scoreTo": 82
+  },
+  "caption": "Digital marketing resumes often miss Google Analytics, Google Ads and campaign ROI. If you've used them, name them.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2026-12-27-2137",
+  "date": "2026-12-27",
+  "slot": "2137",
+  "design": "ba",
+  "hook": "Summary that|says something",
+  "lines": [
+   {
+    "t": "Your resume summary probably says nothing.",
+    "beat": "hook"
+   },
+   {
+    "t": "Here's the before.",
+    "beat": "before"
+   },
+   {
+    "t": "Dynamic, growth-oriented, team player."
+   },
+   {
+    "t": "There is no role, no skill and no experience in it."
+   },
+   {
+    "t": "Now the after.",
+    "beat": "after"
+   },
+   {
+    "t": "Say who you are in one line: role, years, and your main tools."
+   },
+   {
+    "t": "Then say what you want next."
+   },
+   {
+    "t": "Same person, same experience. The match went from 41 to 79 percent."
+   }
+  ],
+  "data": {
+   "title": "Resume summary",
+   "before": [
+    "Dynamic professional with good skills",
+    "Looking for a growth-oriented company",
+    "Hard working and team player"
+   ],
+   "after": [
+    "Accounts executive, 5 years in GST filing and reconciliation",
+    "Handled 300+ vendor accounts in Tally and Excel",
+    "Looking for a senior accounts role in manufacturing"
+   ],
+   "scoreFrom": 41,
+   "scoreTo": 79
+  },
+  "caption": "Replace the buzzwords in your summary with your role, your years of experience and your main tools.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2026-12-28-0847",
+  "date": "2026-12-28",
+  "slot": "0847",
+  "design": "myth",
+  "hook": "Contact in header?|Risky",
+  "lines": [
+   {
+    "t": "Putting your phone number in the header could hide it.",
+    "beat": "hook"
+   },
+   {
+    "t": "Myth: Header and footer are the best place for contact details",
+    "beat": "myth"
+   },
+   {
+    "t": "Many resume templates place your name and phone number in the page header."
+   },
+   {
+    "t": "It looks tidy."
+   },
+   {
+    "t": "Fact: Some ATS ignore headers and footers",
+    "beat": "fact"
+   },
+   {
+    "t": "But some systems don't read headers and footers at all."
+   },
+   {
+    "t": "A recruiter can end up with a resume that has no way to reach you."
+   },
+   {
+    "t": "Do this: put your contact details in the main body",
+    "beat": "tip"
+   }
+  ],
+  "data": {
+   "myth": "Header and footer are the best place for contact details",
+   "fact": "Some ATS ignore headers and footers",
+   "tip": "put your contact details in the main body"
+  },
+  "caption": "Some ATS skip headers and footers. Put your name, phone and email in the main body of the page.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2026-12-28-1317",
+  "date": "2026-12-28",
+  "slot": "1317",
+  "design": "six",
+  "hook": "Experienced?|Education goes down",
+  "lines": [
+   {
+    "t": "You have ten years of experience. Why does your resume start with your degree?",
+    "beat": "hook"
+   },
+   {
+    "t": "Watch the clock. A recruiter is scanning from the top.",
+    "beat": "timer"
+   },
+   {
+    "t": "In those six seconds, a recruiter looks at only a few things."
+   },
+   {
+    "t": "With experience, they look for your recent job titles and companies first.",
+    "beat": "hl"
+   },
+   {
+    "t": "Your college marks from years ago are not what they came for."
+   },
+   {
+    "t": "Putting education first pushes your best work down the page.",
+    "beat": "weak"
+   },
+   {
+    "t": "After a few years of work, move education below your experience."
+   },
+   {
+    "t": "Keep it to the degree, the college and the year."
+   }
+  ],
+  "data": {
+   "title": "Where education goes",
+   "highlight": [
+    "titles",
+    "companies"
+   ],
+   "weak": [
+    "education"
+   ]
+  },
+  "caption": "If you have work experience, put it before education. Recruiters look for recent roles first.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2026-12-28-1847",
+  "date": "2026-12-28",
+  "slot": "1847",
+  "design": "scan",
+  "hook": "HR executive?|Check these",
+  "lines": [
+   {
+    "t": "HR professionals, are you describing your work in words recruiters search for?",
+    "beat": "hook"
+   },
+   {
+    "t": "Let's scan a real hr executive resume against a typical job description."
+   },
+   {
+    "t": "It has Recruitment, Onboarding and Employee relations. Good.",
+    "beat": "found"
+   },
+   {
+    "t": "But it is missing ATS tools, HRIS and Payroll processing.",
+    "beat": "missing"
+   },
+   {
+    "t": "Hiring managers search for tools like HRIS and payroll software by name."
+   },
+   {
+    "t": "If you've used one, name it and say how you used it."
+   },
+   {
+    "t": "Add the missing skills you really have, in the job's exact words, and the match goes from 50 to 83 percent.",
+    "beat": "score"
+   }
+  ],
+  "data": {
+   "role": "HR executive",
+   "found": [
+    "Recruitment",
+    "Onboarding",
+    "Employee relations"
+   ],
+   "missing": [
+    "ATS tools",
+    "HRIS",
+    "Payroll processing"
+   ],
+   "scoreFrom": 50,
+   "scoreTo": 83
+  },
+  "caption": "HR resumes often leave out HRIS, ATS tools and payroll. Name the systems you have actually used.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2026-12-28-2137",
+  "date": "2026-12-28",
+  "slot": "2137",
+  "design": "ba",
+  "hook": "Project bullets|that work",
+  "lines": [
+   {
+    "t": "Your project descriptions are probably too vague.",
+    "beat": "hook"
+   },
+   {
+    "t": "Here's the before.",
+    "beat": "before"
+   },
+   {
+    "t": "Worked on a project. Involved in testing."
+   },
+   {
+    "t": "Which project? Which tools? What came out of it?"
+   },
+   {
+    "t": "Now the after.",
+    "beat": "after"
+   },
+   {
+    "t": "Name the tool, the size and the result."
+   },
+   {
+    "t": "Even a small project looks strong with one real number."
+   },
+   {
+    "t": "Same person, same experience. The match went from 44 to 80 percent."
+   }
+  ],
+  "data": {
+   "title": "Project description",
+   "before": [
+    "Worked on a project for the company",
+    "Involved in testing and delivery",
+    "Learned many new things"
+   ],
+   "after": [
+    "Built a customer feedback form in Power Apps used by 120 staff",
+    "Tested 40 features and logged 85 bugs in Jira",
+    "Delivered 2 weeks before the deadline"
+   ],
+   "scoreFrom": 44,
+   "scoreTo": 80
+  },
+  "caption": "A project line should name the tool, the scale and the result. Here's a before and after.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2026-12-29-0847",
+  "date": "2026-12-29",
+  "slot": "0847",
+  "design": "myth",
+  "hook": "One resume|for all jobs?",
+  "lines": [
+   {
+    "t": "Sending the same resume to every job is costing you callbacks.",
+    "beat": "hook"
+   },
+   {
+    "t": "Myth: One resume works for every job",
+    "beat": "myth"
+   },
+   {
+    "t": "It saves time to send one resume everywhere."
+   },
+   {
+    "t": "But each job post has its own exact words for the skills it wants."
+   },
+   {
+    "t": "Fact: Each job post needs its own keywords",
+    "beat": "fact"
+   },
+   {
+    "t": "The system looks for those words, not close cousins of them."
+   },
+   {
+    "t": "A small edit to your top third can lift your match a lot."
+   },
+   {
+    "t": "Do this: match the top third to each job post",
+    "beat": "tip"
+   }
+  ],
+  "data": {
+   "myth": "One resume works for every job",
+   "fact": "Each job post needs its own keywords",
+   "tip": "match the top third to each job post"
+  },
+  "caption": "Different job posts ask for different words. Spend ten minutes matching your top third to each job.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2026-12-29-1317",
+  "date": "2026-12-29",
+  "slot": "1317",
+  "design": "six",
+  "hook": "Company names|matter",
+  "lines": [
+   {
+    "t": "Recruiters notice which companies you worked at before they read a word of your work.",
+    "beat": "hook"
+   },
+   {
+    "t": "Start the clock. This is the quick first look at your job history.",
+    "beat": "timer"
+   },
+   {
+    "t": "In those six seconds, a recruiter looks at only a few things."
+   },
+   {
+    "t": "The company name and the dates tell them where you've been and for how long.",
+    "beat": "hl"
+   },
+   {
+    "t": "If a company is little known, they can't judge it."
+   },
+   {
+    "t": "Your skills list won't help them here.",
+    "beat": "weak"
+   },
+   {
+    "t": "Add a few words after a lesser-known company: what it does and its size."
+   },
+   {
+    "t": "Use the same date format everywhere."
+   }
+  ],
+  "data": {
+   "title": "Company names and dates",
+   "highlight": [
+    "companies",
+    "dates"
+   ],
+   "weak": [
+    "skills"
+   ]
+  },
+  "caption": "Add a short line about lesser-known employers. Recruiters read companies and dates first.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2026-12-29-1847",
+  "date": "2026-12-29",
+  "slot": "1847",
+  "design": "scan",
+  "hook": "Customer support?|Check this",
+  "lines": [
+   {
+    "t": "Customer support resumes often miss the words companies search for.",
+    "beat": "hook"
+   },
+   {
+    "t": "Let's scan a real customer support executive resume against a typical job description."
+   },
+   {
+    "t": "It has Customer service, Email support and Call handling. Good.",
+    "beat": "found"
+   },
+   {
+    "t": "But it is missing CRM tools, CSAT and SLA.",
+    "beat": "missing"
+   },
+   {
+    "t": "Support job posts mention CRM tools, CSAT scores and SLAs by name."
+   },
+   {
+    "t": "If you worked against targets, write the numbers."
+   },
+   {
+    "t": "Add the missing skills you really have, in the job's exact words, and the match goes from 46 to 81 percent.",
+    "beat": "score"
+   }
+  ],
+  "data": {
+   "role": "Customer support executive",
+   "found": [
+    "Customer service",
+    "Email support",
+    "Call handling"
+   ],
+   "missing": [
+    "CRM tools",
+    "CSAT",
+    "SLA"
+   ],
+   "scoreFrom": 46,
+   "scoreTo": 81
+  },
+  "caption": "Customer support resumes should name CRM tools, CSAT and SLA targets. Add yours with real numbers.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2026-12-29-2137",
+  "date": "2026-12-29",
+  "slot": "2137",
+  "design": "ba",
+  "hook": "Skills section|fix",
+  "lines": [
+   {
+    "t": "Your skills section might be hurting you.",
+    "beat": "hook"
+   },
+   {
+    "t": "Here's the before.",
+    "beat": "before"
+   },
+   {
+    "t": "The list is broad, so the software finds nothing specific."
+   },
+   {
+    "t": "Words like 'quick learner' are not skills it can match."
+   },
+   {
+    "t": "Now the after.",
+    "beat": "after"
+   },
+   {
+    "t": "List specific tools and what you do with them."
+   },
+   {
+    "t": "Group them so they are easy to scan."
+   },
+   {
+    "t": "Same person, same experience. The match went from 39 to 78 percent."
+   }
+  ],
+  "data": {
+   "title": "Skills section",
+   "before": [
+    "MS Office, Internet, Typing",
+    "Communication, teamwork, leadership",
+    "Quick learner"
+   ],
+   "after": [
+    "Excel (pivot tables, VLOOKUP), Tally ERP, GST filing",
+    "SQL (joins, queries), Power BI dashboards",
+    "Email and stakeholder reporting"
+   ],
+   "scoreFrom": 39,
+   "scoreTo": 78
+  },
+  "caption": "Swap vague skills for specific tools. Here's what a stronger skills section looks like.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2026-12-30-0847",
+  "date": "2026-12-30",
+  "slot": "0847",
+  "design": "myth",
+  "hook": "Skill rating bars?|Delete them",
+  "lines": [
+   {
+    "t": "Those skill rating bars on your resume say nothing to the software.",
+    "beat": "hook"
+   },
+   {
+    "t": "Myth: Rating bars and stars show my skill level",
+    "beat": "myth"
+   },
+   {
+    "t": "Bars, stars and dots look good on a template."
+   },
+   {
+    "t": "But they are shapes, not words."
+   },
+   {
+    "t": "Fact: Software can't read bars or stars",
+    "beat": "fact"
+   },
+   {
+    "t": "The software reads the skill name and ignores the bar."
+   },
+   {
+    "t": "A recruiter can't tell what four stars means either."
+   },
+   {
+    "t": "Do this: list skills as plain words",
+    "beat": "tip"
+   }
+  ],
+  "data": {
+   "myth": "Rating bars and stars show my skill level",
+   "fact": "Software can't read bars or stars",
+   "tip": "list skills as plain words"
+  },
+  "caption": "Skill bars and stars are not read by resume software. List skills as words and show the level in your experience.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2026-12-30-1317",
+  "date": "2026-12-30",
+  "slot": "1317",
+  "design": "six",
+  "hook": "Dates look|messy?",
+  "lines": [
+   {
+    "t": "Messy dates make recruiters stop trusting your resume.",
+    "beat": "hook"
+   },
+   {
+    "t": "Watch the clock. A recruiter is checking your timeline.",
+    "beat": "timer"
+   },
+   {
+    "t": "In those six seconds, a recruiter looks at only a few things."
+   },
+   {
+    "t": "They read your dates from the most recent role backwards.",
+    "beat": "hl"
+   },
+   {
+    "t": "If one job says 2021 and the next says March 21, it looks careless."
+   },
+   {
+    "t": "Missing months make it hard to see your experience.",
+    "beat": "weak"
+   },
+   {
+    "t": "Pick one format and use it everywhere, like Mar 2021 to Aug 2023."
+   },
+   {
+    "t": "Put your most recent role first."
+   }
+  ],
+  "data": {
+   "title": "Date format",
+   "highlight": [
+    "dates",
+    "titles"
+   ],
+   "weak": [
+    "summary"
+   ]
+  },
+  "caption": "Use one date format throughout, and list your latest job first. A clean timeline builds trust.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2026-12-30-1847",
+  "date": "2026-12-30",
+  "slot": "1847",
+  "design": "scan",
+  "hook": "Accountant?|Scan this",
+  "lines": [
+   {
+    "t": "Accountants, your resume might be missing the software names companies ask for.",
+    "beat": "hook"
+   },
+   {
+    "t": "Let's scan a real accountant resume against a typical job description."
+   },
+   {
+    "t": "It has Bookkeeping, Reconciliation and Tally. Good.",
+    "beat": "found"
+   },
+   {
+    "t": "But it is missing GST filing, TDS and MIS reporting.",
+    "beat": "missing"
+   },
+   {
+    "t": "Job posts for accountants in India often ask for GST, TDS and MIS reporting by name."
+   },
+   {
+    "t": "If you handled them, say it in those words."
+   },
+   {
+    "t": "Add the missing skills you really have, in the job's exact words, and the match goes from 53 to 85 percent.",
+    "beat": "score"
+   }
+  ],
+  "data": {
+   "role": "Accountant",
+   "found": [
+    "Bookkeeping",
+    "Reconciliation",
+    "Tally"
+   ],
+   "missing": [
+    "GST filing",
+    "TDS",
+    "MIS reporting"
+   ],
+   "scoreFrom": 53,
+   "scoreTo": 85
+  },
+  "caption": "Accounting resumes should name GST, TDS and MIS reporting if you've handled them.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2026-12-30-2137",
+  "date": "2026-12-30",
+  "slot": "2137",
+  "design": "ba",
+  "hook": "Intern resume|makeover",
+  "lines": [
+   {
+    "t": "An internship line that says nothing won't help you.",
+    "beat": "hook"
+   },
+   {
+    "t": "Here's the before.",
+    "beat": "before"
+   },
+   {
+    "t": "Intern. Learned. Helped."
+   },
+   {
+    "t": "No tool, no task, no result."
+   },
+   {
+    "t": "Now the after.",
+    "beat": "after"
+   },
+   {
+    "t": "Say what you made or did, which tool you used, and what changed."
+   },
+   {
+    "t": "Short internships are fine when the work is clear."
+   },
+   {
+    "t": "Same person, same experience. The match went from 36 to 77 percent."
+   }
+  ],
+  "data": {
+   "title": "Internship experience",
+   "before": [
+    "Intern at XYZ Company",
+    "Learned about marketing",
+    "Helped the team"
+   ],
+   "after": [
+    "Marketing intern, 3 months: wrote 20 posts, grew page reach by 18 percent",
+    "Used Canva and Google Sheets to track campaigns",
+    "Presented results to the founder"
+   ],
+   "scoreFrom": 36,
+   "scoreTo": 77
+  },
+  "caption": "Make internships count: name the work, the tool and one result.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2026-12-31-0847",
+  "date": "2026-12-31",
+  "slot": "0847",
+  "design": "myth",
+  "hook": "Longer resume|is better?",
+  "lines": [
+   {
+    "t": "A longer resume doesn't mean a stronger one.",
+    "beat": "hook"
+   },
+   {
+    "t": "Myth: A longer resume looks more experienced",
+    "beat": "myth"
+   },
+   {
+    "t": "It feels like more pages show more effort."
+   },
+   {
+    "t": "But a recruiter has dozens of resumes to get through."
+   },
+   {
+    "t": "Fact: Short and relevant gets read",
+    "beat": "fact"
+   },
+   {
+    "t": "Early in your career, one page is usually enough."
+   },
+   {
+    "t": "Even with long experience, two pages is a sensible limit."
+   },
+   {
+    "t": "Do this: one page early on, two pages at most",
+    "beat": "tip"
+   }
+  ],
+  "data": {
+   "myth": "A longer resume looks more experienced",
+   "fact": "Short and relevant gets read",
+   "tip": "one page early on, two pages at most"
+  },
+  "caption": "Early in your career, keep it to one page. With long experience, two pages is plenty.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2026-12-31-1317",
+  "date": "2026-12-31",
+  "slot": "1317",
+  "design": "six",
+  "hook": "Your name|and headline",
+  "lines": [
+   {
+    "t": "The very first thing a recruiter reads is your name and your headline.",
+    "beat": "hook"
+   },
+   {
+    "t": "Start the clock. The scan begins at the top of the page.",
+    "beat": "timer"
+   },
+   {
+    "t": "In those six seconds, a recruiter looks at only a few things."
+   },
+   {
+    "t": "Your name, and a headline with the role you want, tell them who you are.",
+    "beat": "hl"
+   },
+   {
+    "t": "If the top says only 'Resume' or 'CV', that space is wasted."
+   },
+   {
+    "t": "A college name at the top says little for an experienced person.",
+    "beat": "weak"
+   },
+   {
+    "t": "Put your name, then the role you're targeting, like Senior Accountant."
+   },
+   {
+    "t": "Keep your phone and email on the same line."
+   }
+  ],
+  "data": {
+   "title": "Name and headline",
+   "highlight": [
+    "name",
+    "titles"
+   ],
+   "weak": [
+    "education"
+   ]
+  },
+  "caption": "Use the top of your resume for your name and the role you want. It's the first thing they read.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2026-12-31-1847",
+  "date": "2026-12-31",
+  "slot": "1847",
+  "design": "scan",
+  "hook": "Sales executive?|Check this",
+  "lines": [
+   {
+    "t": "Sales resumes often hide the numbers that matter most.",
+    "beat": "hook"
+   },
+   {
+    "t": "Let's scan a real sales executive resume against a typical job description."
+   },
+   {
+    "t": "It has Lead generation, Client meetings and Negotiation. Good.",
+    "beat": "found"
+   },
+   {
+    "t": "But it is missing CRM, Quota achievement and B2B sales.",
+    "beat": "missing"
+   },
+   {
+    "t": "Sales roles search for CRM tools and targets, not just 'good with people'."
+   },
+   {
+    "t": "Write the target and what you achieved against it."
+   },
+   {
+    "t": "Add the missing skills you really have, in the job's exact words, and the match goes from 49 to 84 percent.",
+    "beat": "score"
+   }
+  ],
+  "data": {
+   "role": "Sales executive",
+   "found": [
+    "Lead generation",
+    "Client meetings",
+    "Negotiation"
+   ],
+   "missing": [
+    "CRM",
+    "Quota achievement",
+    "B2B sales"
+   ],
+   "scoreFrom": 49,
+   "scoreTo": 84
+  },
+  "caption": "Sales resumes need targets and results. Add CRM tools, quota achievement and B2B or B2C in your own words.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2026-12-31-2137",
+  "date": "2026-12-31",
+  "slot": "2137",
+  "design": "ba",
+  "hook": "Achievements|not duties",
+  "lines": [
+   {
+    "t": "Your resume lists your duties. It should list your wins.",
+    "beat": "hook"
+   },
+   {
+    "t": "Here's the before.",
+    "beat": "before"
+   },
+   {
+    "t": "Every line describes the job, not the person."
+   },
+   {
+    "t": "Anyone in the same role could write the same thing."
+   },
+   {
+    "t": "Now the after.",
+    "beat": "after"
+   },
+   {
+    "t": "Turn each duty into a result with a number."
+   },
+   {
+    "t": "If you don't have exact numbers, use honest estimates."
+   },
+   {
+    "t": "Same person, same experience. The match went from 42 to 82 percent."
+   }
+  ],
+  "data": {
+   "title": "Duties to achievements",
+   "before": [
+    "Responsible for sales in my region",
+    "Handled customer meetings",
+    "Prepared monthly reports"
+   ],
+   "after": [
+    "Grew regional sales by 22 percent in 12 months",
+    "Closed 14 new B2B clients, average deal 3 lakh",
+    "Cut report time from 2 days to 3 hours with a Power BI dashboard"
+   ],
+   "scoreFrom": 42,
+   "scoreTo": 82
+  },
+  "caption": "Turn duties into achievements: what you did, and what changed because of it.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2027-01-01-0847",
+  "date": "2027-01-01",
+  "slot": "0847",
+  "design": "myth",
+  "hook": "Creative headings?|Not now",
+  "lines": [
+   {
+    "t": "Creative section names can make your resume harder to read.",
+    "beat": "hook"
+   },
+   {
+    "t": "Myth: Unique section names show personality",
+    "beat": "myth"
+   },
+   {
+    "t": "Names like 'My Journey' or 'What I Bring' feel fresh."
+   },
+   {
+    "t": "But resume software looks for the usual section names."
+   },
+   {
+    "t": "Fact: Standard headings are understood best",
+    "beat": "fact"
+   },
+   {
+    "t": "If it can't find Experience, it may not read your jobs as jobs."
+   },
+   {
+    "t": "Your best work can end up unsorted."
+   },
+   {
+    "t": "Do this: use Experience, Education, Skills",
+    "beat": "tip"
+   }
+  ],
+  "data": {
+   "myth": "Unique section names show personality",
+   "fact": "Standard headings are understood best",
+   "tip": "use Experience, Education, Skills"
+  },
+  "caption": "Use standard section names like Experience, Education and Skills. Save the personality for your bullets.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2027-01-01-1317",
+  "date": "2027-01-01",
+  "slot": "1317",
+  "design": "six",
+  "hook": "Recent role first|always",
+  "lines": [
+   {
+    "t": "Start the new year with your resume in the right order.",
+    "beat": "hook"
+   },
+   {
+    "t": "Watch the clock. A recruiter is reading your history.",
+    "beat": "timer"
+   },
+   {
+    "t": "In those six seconds, a recruiter looks at only a few things."
+   },
+   {
+    "t": "They want your most recent job at the top, with its dates.",
+    "beat": "hl"
+   },
+   {
+    "t": "Older roles first make them dig for your current level."
+   },
+   {
+    "t": "That wastes the few seconds you have.",
+    "beat": "weak"
+   },
+   {
+    "t": "List your jobs from newest to oldest."
+   },
+   {
+    "t": "Give the latest role the most detail."
+   }
+  ],
+  "data": {
+   "title": "Latest role first",
+   "highlight": [
+    "titles",
+    "dates"
+   ],
+   "weak": [
+    "education"
+   ]
+  },
+  "caption": "List your jobs newest first, and give the latest the most detail. Recruiters care about recent work.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2027-01-01-1847",
+  "date": "2027-01-01",
+  "slot": "1847",
+  "design": "scan",
+  "hook": "Project manager?|Scan this",
+  "lines": [
+   {
+    "t": "Project managers, the right keywords can open the next door.",
+    "beat": "hook"
+   },
+   {
+    "t": "Let's scan a real project manager resume against a typical job description."
+   },
+   {
+    "t": "It has Project planning, Stakeholder management and Team leadership. Good.",
+    "beat": "found"
+   },
+   {
+    "t": "But it is missing Agile, Risk management and Budget tracking.",
+    "beat": "missing"
+   },
+   {
+    "t": "Job posts name the method: Agile, Scrum or Waterfall."
+   },
+   {
+    "t": "Add the size of your team and your budget if you can."
+   },
+   {
+    "t": "Add the missing skills you really have, in the job's exact words, and the match goes from 51 to 85 percent.",
+    "beat": "score"
+   }
+  ],
+  "data": {
+   "role": "Project manager",
+   "found": [
+    "Project planning",
+    "Stakeholder management",
+    "Team leadership"
+   ],
+   "missing": [
+    "Agile",
+    "Risk management",
+    "Budget tracking"
+   ],
+   "scoreFrom": 51,
+   "scoreTo": 85
+  },
+  "caption": "Project manager resumes should name the method, tools, team size and budget. Add what you've really handled.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2027-01-01-2137",
+  "date": "2027-01-01",
+  "slot": "2137",
+  "design": "ba",
+  "hook": "Job titles|made clear",
+  "lines": [
+   {
+    "t": "A confusing job title can make a good resume look weak.",
+    "beat": "hook"
+   },
+   {
+    "t": "Here's the before.",
+    "beat": "before"
+   },
+   {
+    "t": "Internal titles mean nothing outside your company."
+   },
+   {
+    "t": "The software searches for the usual market titles."
+   },
+   {
+    "t": "Now the after.",
+    "beat": "after"
+   },
+   {
+    "t": "Use the common title and keep the official one in brackets."
+   },
+   {
+    "t": "It's honest and easy to find."
+   },
+   {
+    "t": "Same person, same experience. The match went from 45 to 80 percent."
+   }
+  ],
+  "data": {
+   "title": "Job titles",
+   "before": [
+    "Associate Level 2",
+    "Executive 3",
+    "Team Member"
+   ],
+   "after": [
+    "Customer Support Executive (Associate Level 2)",
+    "Business Analyst (Executive 3)",
+    "Software Tester (Team Member)"
+   ],
+   "scoreFrom": 45,
+   "scoreTo": 80
+  },
+  "caption": "Add the market-standard title next to your internal one, so both people and software understand it.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2027-01-02-0847",
+  "date": "2027-01-02",
+  "slot": "0847",
+  "design": "myth",
+  "hook": "ATS rejects you?|Not quite",
+  "lines": [
+   {
+    "t": "Most people believe the ATS rejects them automatically. That's not the full story.",
+    "beat": "hook"
+   },
+   {
+    "t": "Myth: The ATS automatically rejects most resumes",
+    "beat": "myth"
+   },
+   {
+    "t": "An ATS stores and sorts the resumes a company receives."
+   },
+   {
+    "t": "It is mainly a database."
+   },
+   {
+    "t": "Fact: Recruiters search and filter what the ATS holds",
+    "beat": "fact"
+   },
+   {
+    "t": "Recruiters search it by keywords, titles and skills."
+   },
+   {
+    "t": "If your resume doesn't use those words, it simply isn't found."
+   },
+   {
+    "t": "Do this: make your resume easy to find and read",
+    "beat": "tip"
+   }
+  ],
+  "data": {
+   "myth": "The ATS automatically rejects most resumes",
+   "fact": "Recruiters search and filter what the ATS holds",
+   "tip": "make your resume easy to find and read"
+  },
+  "caption": "Most ATS organise resumes, and recruiters search them. Use the right words so you can be found.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2027-01-02-1317",
+  "date": "2027-01-02",
+  "slot": "1317",
+  "design": "six",
+  "hook": "Numbers get|noticed",
+  "lines": [
+   {
+    "t": "Numbers are the fastest way to get a recruiter's attention.",
+    "beat": "hook"
+   },
+   {
+    "t": "Start the clock. A recruiter is skimming for proof.",
+    "beat": "timer"
+   },
+   {
+    "t": "In those six seconds, a recruiter looks at only a few things."
+   },
+   {
+    "t": "Numbers jump out: a percentage, a count, a time saved.",
+    "beat": "hl"
+   },
+   {
+    "t": "A page without a single number looks like a list of duties."
+   },
+   {
+    "t": "A summary full of adjectives doesn't prove anything.",
+    "beat": "weak"
+   },
+   {
+    "t": "Add one number to each of your top bullets."
+   },
+   {
+    "t": "Revenue, time, team size, users, tickets. Anything real."
+   }
+  ],
+  "data": {
+   "title": "Numbers and companies",
+   "highlight": [
+    "numbers",
+    "companies"
+   ],
+   "weak": [
+    "summary"
+   ]
+  },
+  "caption": "Put a real number in your top bullets. Numbers are what recruiters notice first.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2027-01-02-1847",
+  "date": "2027-01-02",
+  "slot": "1847",
+  "design": "scan",
+  "hook": "Software tester?|Scan this",
+  "lines": [
+   {
+    "t": "Testers, your resume may be missing the tools recruiters search for.",
+    "beat": "hook"
+   },
+   {
+    "t": "Let's scan a real software tester resume against a typical job description."
+   },
+   {
+    "t": "It has Manual testing, Test cases and Bug reporting. Good.",
+    "beat": "found"
+   },
+   {
+    "t": "But it is missing Selenium, API testing and Jira.",
+    "beat": "missing"
+   },
+   {
+    "t": "Tester job posts often name Selenium, Postman and Jira."
+   },
+   {
+    "t": "If you have used them, write which tool you used for what."
+   },
+   {
+    "t": "Add the missing skills you really have, in the job's exact words, and the match goes from 47 to 82 percent.",
+    "beat": "score"
+   }
+  ],
+  "data": {
+   "role": "Software tester",
+   "found": [
+    "Manual testing",
+    "Test cases",
+    "Bug reporting"
+   ],
+   "missing": [
+    "Selenium",
+    "API testing",
+    "Jira"
+   ],
+   "scoreFrom": 47,
+   "scoreTo": 82
+  },
+  "caption": "Tester resumes should name Selenium, API testing and Jira if you've worked with them.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2027-01-02-2137",
+  "date": "2027-01-02",
+  "slot": "2137",
+  "design": "ba",
+  "hook": "Resume headline|upgrade",
+  "lines": [
+   {
+    "t": "A weak headline at the top wastes your best space.",
+    "beat": "hook"
+   },
+   {
+    "t": "Here's the before.",
+    "beat": "before"
+   },
+   {
+    "t": "The top of the page has no name, no role and no skills."
+   },
+   {
+    "t": "That's the most-read space on your resume."
+   },
+   {
+    "t": "Now the after.",
+    "beat": "after"
+   },
+   {
+    "t": "Lead with your name and the role you want."
+   },
+   {
+    "t": "Add two or three key skills beside it."
+   },
+   {
+    "t": "Same person, same experience. The match went from 40 to 78 percent."
+   }
+  ],
+  "data": {
+   "title": "Resume headline",
+   "before": [
+    "Resume",
+    "Curriculum Vitae",
+    "Fresher looking for a job"
+   ],
+   "after": [
+    "Priya Sharma | Business Analyst | SQL, Power BI, Excel",
+    "Hyderabad | priya@email.com | 98xxxxxx10",
+    "Targeting: Business Analyst roles"
+   ],
+   "scoreFrom": 40,
+   "scoreTo": 78
+  },
+  "caption": "Use your headline for your name, your target role and your top skills.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2027-01-03-0847",
+  "date": "2027-01-03",
+  "slot": "0847",
+  "design": "myth",
+  "hook": "Add a photo?|Skip it",
+  "lines": [
+   {
+    "t": "Putting a photo on your resume can cause problems.",
+    "beat": "hook"
+   },
+   {
+    "t": "Myth: A photo makes a resume personal",
+    "beat": "myth"
+   },
+   {
+    "t": "It's common to see photos on resumes in India."
+   },
+   {
+    "t": "But resume software can't use them."
+   },
+   {
+    "t": "Fact: Photos can break parsing and are unnecessary",
+    "beat": "fact"
+   },
+   {
+    "t": "A photo placed in the header can disturb how your text is read."
+   },
+   {
+    "t": "Many recruiters prefer to focus on skills."
+   },
+   {
+    "t": "Do this: skip the photo, add your LinkedIn link",
+    "beat": "tip"
+   }
+  ],
+  "data": {
+   "myth": "A photo makes a resume personal",
+   "fact": "Photos can break parsing and are unnecessary",
+   "tip": "skip the photo, add your LinkedIn link"
+  },
+  "caption": "Skip the photo. It can disturb how resume software reads your page, and it adds nothing to your skills.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2027-01-03-1317",
+  "date": "2027-01-03",
+  "slot": "1317",
+  "design": "six",
+  "hook": "Skills near|the top",
+  "lines": [
+   {
+    "t": "Recruiters look for your skills near the top.",
+    "beat": "hook"
+   },
+   {
+    "t": "Watch the clock. A recruiter has the job post open next to your resume.",
+    "beat": "timer"
+   },
+   {
+    "t": "In those six seconds, a recruiter looks at only a few things."
+   },
+   {
+    "t": "They compare the skills in the post with the skills they can see on your page.",
+    "beat": "hl"
+   },
+   {
+    "t": "If your skills are buried on page two, they may not find them."
+   },
+   {
+    "t": "A summary about being passionate doesn't help the match.",
+    "beat": "weak"
+   },
+   {
+    "t": "Put a skills section near the top, in the job's own words."
+   },
+   {
+    "t": "Only list skills you can talk about in an interview."
+   }
+  ],
+  "data": {
+   "title": "Skills to match the job",
+   "highlight": [
+    "skills",
+    "titles"
+   ],
+   "weak": [
+    "summary"
+   ]
+  },
+  "caption": "Show your key skills near the top, in the words the job post uses. Make the match easy to see.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2027-01-03-1847",
+  "date": "2027-01-03",
+  "slot": "1847",
+  "design": "scan",
+  "hook": "Content writer?|Scan this",
+  "lines": [
+   {
+    "t": "Content writers, a few keywords can decide if you're shortlisted.",
+    "beat": "hook"
+   },
+   {
+    "t": "Let's scan a real content writer resume against a typical job description."
+   },
+   {
+    "t": "It has Blog writing, Copywriting and Editing. Good.",
+    "beat": "found"
+   },
+   {
+    "t": "But it is missing SEO writing, WordPress and Keyword research.",
+    "beat": "missing"
+   },
+   {
+    "t": "Content jobs ask for SEO and a CMS like WordPress by name."
+   },
+   {
+    "t": "Add links or numbers: articles written, traffic gained."
+   },
+   {
+    "t": "Add the missing skills you really have, in the job's exact words, and the match goes from 50 to 84 percent.",
+    "beat": "score"
+   }
+  ],
+  "data": {
+   "role": "Content writer",
+   "found": [
+    "Blog writing",
+    "Copywriting",
+    "Editing"
+   ],
+   "missing": [
+    "SEO writing",
+    "WordPress",
+    "Keyword research"
+   ],
+   "scoreFrom": 50,
+   "scoreTo": 84
+  },
+  "caption": "Content writer resumes often miss SEO writing, WordPress and keyword research. Add them if you've done the work.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2027-01-03-2137",
+  "date": "2027-01-03",
+  "slot": "2137",
+  "design": "ba",
+  "hook": "Fresher education|focus",
+  "lines": [
+   {
+    "t": "As a fresher, how you show your education matters.",
+    "beat": "hook"
+   },
+   {
+    "t": "Here's the before.",
+    "beat": "before"
+   },
+   {
+    "t": "The education is there, but it's all about marks."
+   },
+   {
+    "t": "Nothing shows what you can do."
+   },
+   {
+    "t": "Now the after.",
+    "beat": "after"
+   },
+   {
+    "t": "Add projects, tools and certifications beside your degree."
+   },
+   {
+    "t": "Hobbies can go, unless they relate to the job."
+   },
+   {
+    "t": "Same person, same experience. The match went from 37 to 77 percent."
+   }
+  ],
+  "data": {
+   "title": "Fresher education section",
+   "before": [
+    "B.Tech, 2025, 7.8 CGPA",
+    "Class 12, Class 10 marks",
+    "Hobbies: music, travel"
+   ],
+   "after": [
+    "B.Tech Computer Science, 2025",
+    "Projects: weather app in Python, student database in SQL",
+    "Certification: Excel and SQL course"
+   ],
+   "scoreFrom": 37,
+   "scoreTo": 77
+  },
+  "caption": "Freshers: show projects and tools next to your degree, not only marks.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2027-01-04-0847",
+  "date": "2027-01-04",
+  "slot": "0847",
+  "design": "myth",
+  "hook": "Hidden keywords?|Don't",
+  "lines": [
+   {
+    "t": "Hiding keywords in white text is a trick that often backfires.",
+    "beat": "hook"
+   },
+   {
+    "t": "Myth: White text keywords beat the system",
+    "beat": "myth"
+   },
+   {
+    "t": "Some people paste job words in white font, hoping the software counts them."
+   },
+   {
+    "t": "It can look clever."
+   },
+   {
+    "t": "Fact: Hidden text can get you rejected",
+    "beat": "fact"
+   },
+   {
+    "t": "Many systems and recruiters spot hidden text, and it can get you rejected."
+   },
+   {
+    "t": "It also tells a recruiter nothing true about you."
+   },
+   {
+    "t": "Do this: use keywords honestly, in your real experience",
+    "beat": "tip"
+   }
+  ],
+  "data": {
+   "myth": "White text keywords beat the system",
+   "fact": "Hidden text can get you rejected",
+   "tip": "use keywords honestly, in your real experience"
+  },
+  "caption": "Don't hide keywords in white text. Use the right words honestly in your real experience instead.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2027-01-04-1317",
+  "date": "2027-01-04",
+  "slot": "1317",
+  "design": "six",
+  "hook": "Do your bullets|show proof?",
+  "lines": [
+   {
+    "t": "Recruiters read your bullets for proof, not for adjectives.",
+    "beat": "hook"
+   },
+   {
+    "t": "Start the clock. A recruiter is reading your latest job.",
+    "beat": "timer"
+   },
+   {
+    "t": "In those six seconds, a recruiter looks at only a few things."
+   },
+   {
+    "t": "They stop at bullets that show a result with a number.",
+    "beat": "hl"
+   },
+   {
+    "t": "Words like hardworking and dedicated don't prove anything."
+   },
+   {
+    "t": "A summary built from adjectives gets skipped.",
+    "beat": "weak"
+   },
+   {
+    "t": "Write what you did and what changed."
+   },
+   {
+    "t": "Keep the best proof in your most recent role."
+   }
+  ],
+  "data": {
+   "title": "Proof in bullets",
+   "highlight": [
+    "numbers",
+    "companies"
+   ],
+   "weak": [
+    "summary"
+   ]
+  },
+  "caption": "Show proof, not adjectives. Put results and numbers in your latest role first.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2027-01-04-1847",
+  "date": "2027-01-04",
+  "slot": "1847",
+  "design": "scan",
+  "hook": "Operations role?|Check this",
+  "lines": [
+   {
+    "t": "Operations resumes often miss the process words that recruiters search for.",
+    "beat": "hook"
+   },
+   {
+    "t": "Let's scan a real operations executive resume against a typical job description."
+   },
+   {
+    "t": "It has Vendor coordination, Inventory and Reporting. Good.",
+    "beat": "found"
+   },
+   {
+    "t": "But it is missing Process improvement, ERP and Cost reduction.",
+    "beat": "missing"
+   },
+   {
+    "t": "Operations job posts mention ERP, MIS and process improvement."
+   },
+   {
+    "t": "If you saved time or cost, write the number."
+   },
+   {
+    "t": "Add the missing skills you really have, in the job's exact words, and the match goes from 48 to 83 percent.",
+    "beat": "score"
+   }
+  ],
+  "data": {
+   "role": "Operations executive",
+   "found": [
+    "Vendor coordination",
+    "Inventory",
+    "Reporting"
+   ],
+   "missing": [
+    "Process improvement",
+    "ERP",
+    "Cost reduction"
+   ],
+   "scoreFrom": 48,
+   "scoreTo": 83
+  },
+  "caption": "Operations resumes should name ERP tools, process improvement and cost savings, with real numbers.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
+ },
+ {
+  "id": "2027-01-04-2137",
+  "date": "2027-01-04",
+  "slot": "2137",
+  "design": "ba",
+  "hook": "Career switch|resume",
+  "lines": [
+   {
+    "t": "Changing careers? Your old resume won't carry you.",
+    "beat": "hook"
+   },
+   {
+    "t": "Here's the before.",
+    "beat": "before"
+   },
+   {
+    "t": "The old resume talks about teaching only."
+   },
+   {
+    "t": "It doesn't match any corporate job post."
+   },
+   {
+    "t": "Now the after.",
+    "beat": "after"
+   },
+   {
+    "t": "Describe past work using the new role's words."
+   },
+   {
+    "t": "Show a course, a project or a sample that proves the switch."
+   },
+   {
+    "t": "Same person, same experience. The match went from 33 to 76 percent."
+   }
+  ],
+  "data": {
+   "title": "Career switch",
+   "before": [
+    "Teacher with 6 years of experience",
+    "Good at explaining and communicating",
+    "Looking to move to corporate"
+   ],
+   "after": [
+    "Teacher turned learning content developer: built 40 lessons and quizzes in PowerPoint and Canva",
+    "Trained 300+ students, 92 percent pass rate",
+    "Course: Instructional design, 2025"
+   ],
+   "scoreFrom": 33,
+   "scoreTo": 76
+  },
+  "caption": "Switching careers? Describe your past work in the new role's words, and show proof.\n\nFree ATS check → atsaathi.com (link in bio)\n\n#ATSResume #ResumeTips #JobSearchIndia #ATSaathi #CareerTips #JobsInIndia #Naukri #LinkedInIndia"
  }
 ]

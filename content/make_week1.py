@@ -229,5 +229,6 @@ ba("2026-12-26", "Back after|a break", "Returning to work after a break? Fix thi
    ["Say what you did during the break, even briefly.", "Bring back the numbers from your old role.", "Show you're current with today's tools."],
    "Coming back after a career break? Show you're current, and bring back your numbers.")
 
-json.dump(R, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "reels.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-print(len(R), "reels")
+if __name__ == "__main__":
+    json.dump(R, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "reels.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(len(R), "reels")

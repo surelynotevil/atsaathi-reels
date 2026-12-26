@@ -10,6 +10,7 @@ import argparse, datetime, glob, hashlib, json, os, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import voice
+import studio
 
 CTA = "Check your resume for free at atsaathi.com. Link in bio."
 
@@ -50,7 +51,7 @@ def main():
     ap.add_argument("--ids", default="")
     ap.add_argument("--preview", action="store_true")
     a = ap.parse_args()
-    reels = load()
+    reels = load() + studio.load()   # studio = the new style (content/studio.json), rendered from motion/src2
     if a.ids:
         want = set(a.ids.split(","))
         todo = [r for r in reels if r["id"] in want]
@@ -64,13 +65,21 @@ def main():
     mf = os.environ.get("MANIFEST", "")
     if mf and os.path.exists(mf):
         done = {m["id"]: m.get("hash") for m in json.load(open(mf, encoding="utf-8")).get("items", [])}
-    todo = [r for r in todo if done.get(r["id"]) != reel_hash(r, code)]
+    todo = [r for r in todo if done.get(r["id"]) != (studio.reel_hash(r) if r.get("studio") else reel_hash(r, code))]
     if not todo:
         print("nothing to render"); return
     os.makedirs(os.path.join(ROOT, "out"), exist_ok=True)
     os.makedirs(os.path.join(ROOT, "motion", "public", "audio"), exist_ok=True)
     jobs, made = [], []
     for r in todo:
+        if r.get("studio"):
+            p = studio.props_for(r)
+            jobs.append({"id": r["id"], "props": p, "out": f"../out/{r['id']}.mp4", "cover": f"../out/{r['id']}.jpg", "entry": "src2/index.tsx",
+                         "coverFrame": p["durationMs"] / 1000 * 30 * r.get("cover_at", 0.3)})
+            made.append({"id": r["id"], "date": r["date"], "slot": r["slot"], "design": r["design"], "caption": r["caption"],
+                         "seconds": round(p["durationMs"] / 1000, 1), "hash": studio.reel_hash(r)})
+            print(f"voice ready: {r['id']} ({p['durationMs'] / 1000:.1f}s)")
+            continue
         p = props_for(r)
         if a.preview:
             p["durationMs"] = min(p["durationMs"], 12000)

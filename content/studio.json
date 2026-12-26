@@ -1,0 +1,4881 @@
+[
+ {
+  "id": "2026-12-28-1417-h01",
+  "studio": true,
+  "design": "chat",
+  "tag": "HR trap",
+  "lang": "hi",
+  "mood": "tense",
+  "data": {
+   "who": "HR"
+  },
+  "lines": [
+   {
+    "t": "What's your expected CTC?",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "What's your expected CTC?"
+     }
+    ]
+   },
+   {
+    "t": "Aapne bola: 30% hike.",
+    "say": "आपने बोला, thirty percent hike.",
+    "do": [
+     {
+      "k": "out",
+      "text": "30% hike"
+     }
+    ]
+   },
+   {
+    "t": "Bas. Yahin galti ho gayi.",
+    "say": "बस। यहीं गलती हो गई।",
+    "do": [
+     {
+      "k": "strike"
+     },
+     {
+      "k": "stamp",
+      "text": "Too early",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "Unka budget zyada ho sakta tha.",
+    "say": "उनका budget ज़्यादा हो सकता था।",
+    "do": [
+     {
+      "k": "meter",
+      "left": "You said ₹7.8 L",
+      "right": "Budget ₹10 L",
+      "pct": 78
+     }
+    ]
+   },
+   {
+    "t": "Pehle budget poocho.",
+    "say": "पहले budget पूछो।",
+    "do": [
+     {
+      "k": "better",
+      "text": "What's the budget for this role?"
+     }
+    ]
+   },
+   {
+    "t": "Aap kya bolte ho?",
+    "say": "आप क्या बोलते हो?",
+    "do": [
+     {
+      "k": "big",
+      "text": "Aap kya bolte ho?"
+     }
+    ]
+   }
+  ],
+  "caption": "\"Expected CTC?\" Don't say a number first.\n\nSave this before your next HR call. Check your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2026-12-28",
+  "slot": "1417"
+ },
+ {
+  "id": "2026-12-29-1138-f01",
+  "studio": true,
+  "design": "filter",
+  "tag": "Inside the recruiter's screen",
+  "lang": "hi",
+  "mood": "tense",
+  "data": {
+   "role": "Data Analyst",
+   "total": 312,
+   "rows": [
+    {
+     "name": "Ravi",
+     "skills": "Excel",
+     "out": 1
+    },
+    {
+     "name": "Sneha",
+     "skills": "SQL, Power BI, Python"
+    },
+    {
+     "name": "You",
+     "skills": "Databases, reports, charts",
+     "out": 2,
+     "you": true
+    },
+    {
+     "name": "Arjun",
+     "skills": "SQL, Tableau",
+     "out": 2
+    },
+    {
+     "name": "Pooja",
+     "skills": "SQL, Power BI"
+    }
+   ]
+  },
+  "lines": [
+   {
+    "t": "Ek job. 312 log.",
+    "say": "एक job. तीन सौ बारह लोग।",
+    "do": []
+   },
+   {
+    "t": "Recruiter likhta hai: SQL.",
+    "say": "Recruiter लिखता है, S Q L.",
+    "do": [
+     {
+      "k": "filter",
+      "text": "SQL",
+      "left": 94
+     }
+    ]
+   },
+   {
+    "t": "Phir Power BI.",
+    "say": "फिर Power B I.",
+    "do": [
+     {
+      "k": "filter",
+      "text": "SQL + Power BI",
+      "left": 9
+     }
+    ]
+   },
+   {
+    "t": "Aap yeh kaam roz karte ho.",
+    "say": "आप यह काम रोज़ करते हो।",
+    "do": []
+   },
+   {
+    "t": "Par resume mein likha tha: charts.",
+    "say": "पर resume में लिखा था, charts.",
+    "do": [
+     {
+      "k": "stamp",
+      "text": "You're out",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "Tool ka naam likho.",
+    "say": "Tool का नाम लिखो।",
+    "do": [
+     {
+      "k": "big",
+      "text": "Tool ka naam likha hai?"
+     }
+    ]
+   }
+  ],
+  "caption": "312 applicants. 1 filter. Are you still there?\n\nExample screen with invented people. Real systems differ.\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2026-12-29",
+  "slot": "1138"
+ },
+ {
+  "id": "2026-12-30-1505-s04",
+  "studio": true,
+  "design": "twocol",
+  "tag": "Software vs you",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "name": "Priya Nair",
+   "title": "Data Analyst",
+   "left": [
+    "SKILLS",
+    "Excel",
+    "SQL",
+    "Power BI",
+    "CONTACT",
+    "Pune",
+    "98xxx xxxxx"
+   ],
+   "right": [
+    "EXPERIENCE",
+    "Data Analyst, 2023 to now",
+    "Sales dashboards for 12 cities",
+    "Saved 10 hours a week",
+    "EDUCATION",
+    "B.Sc Statistics, 2022"
+   ]
+  },
+  "lines": [
+   {
+    "t": "Beautiful resume. Now watch what some software reads.",
+    "do": [
+     {
+      "k": "scan",
+      "after": 700
+     }
+    ]
+   },
+   {
+    "t": "It reads straight across. Left, right, left, right.",
+    "do": [
+     {
+      "k": "robot",
+      "text": "Skills Experience\nExcel Data Analyst, 2023\nSQL Sales dashboards for\nPower BI 12 cities Saved\nContact 10 hours a week\nPune Education 98xxx\nB.Sc Statistics xxxxx",
+      "dur": 3600
+     }
+    ]
+   },
+   {
+    "t": "Your skills are now inside your job history.",
+    "do": [
+     {
+      "k": "stamp",
+      "text": "Scrambled",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "Not every system does this. Why take the risk?",
+    "do": []
+   },
+   {
+    "t": "One column. Simple headings.",
+    "do": [
+     {
+      "k": "big",
+      "text": "One column. Always safe."
+     }
+    ]
+   }
+  ],
+  "caption": "Your resume, as read by the software\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2026-12-30",
+  "slot": "1505"
+ },
+ {
+  "id": "2026-12-31-1326-h03",
+  "studio": true,
+  "design": "chat",
+  "tag": "HR trap",
+  "lang": "hi",
+  "mood": "tense",
+  "data": {
+   "who": "HR"
+  },
+  "lines": [
+   {
+    "t": "You're selected! Please resign today.",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "You're selected! Please resign today."
+     }
+    ]
+   },
+   {
+    "t": "Aur aapne resign kar diya.",
+    "say": "और आपने resign कर दिया।",
+    "do": [
+     {
+      "k": "out",
+      "text": "Resigned!"
+     }
+    ]
+   },
+   {
+    "t": "Offer letter aaya? Nahi.",
+    "say": "Offer letter आया? नहीं।",
+    "do": [
+     {
+      "k": "strike"
+     },
+     {
+      "k": "stamp",
+      "text": "Risky",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "Agar offer ruk gaya, toh dono job gayi.",
+    "say": "अगर offer रुक गया, तो दोनों job गई।",
+    "do": []
+   },
+   {
+    "t": "Pehle letter, phir resignation.",
+    "say": "पहले letter, फिर resignation.",
+    "do": [
+     {
+      "k": "better",
+      "text": "I'll resign once I have the signed offer."
+     }
+    ]
+   },
+   {
+    "t": "Kisi ko bhejo jo switch kar raha hai",
+    "say": "किसी को भेजो जो switch कर रहा है।",
+    "do": [
+     {
+      "k": "big",
+      "text": "Kisi ko bhejo jo switch kar raha hai"
+     }
+    ]
+   }
+  ],
+  "caption": "Never resign on a phone call.\n\nSave this before your next HR call. Check your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2026-12-31",
+  "slot": "1326"
+ },
+ {
+  "id": "2027-01-01-2237-a01",
+  "studio": true,
+  "design": "ab",
+  "tag": "Which gets the call?",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "q": "Which line gets the call?",
+   "items": [
+    "Responsible for managing the team",
+    "Led 8 people, cut errors by 30%"
+   ]
+  },
+  "lines": [
+   {
+    "t": "Which line gets the call? A, or B?",
+    "do": []
+   },
+   {
+    "t": "",
+    "do": [
+     {
+      "k": "timer",
+      "n": 3
+     }
+    ],
+    "hold": 2.35
+   },
+   {
+    "t": "B.",
+    "do": [
+     {
+      "k": "win",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "t": "One is a duty. The other is a result.",
+    "do": [
+     {
+      "k": "why",
+      "text": "Duty vs result"
+     }
+    ]
+   },
+   {
+    "t": "Fix one line today.",
+    "do": []
+   }
+  ],
+  "caption": "A or B: which line gets the call?\n\nA or B? Comment before you see the answer 👇\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-01",
+  "slot": "2237"
+ },
+ {
+  "id": "2027-01-02-1453-j01",
+  "studio": true,
+  "design": "count",
+  "tag": "Job hunt truth",
+  "lang": "hi",
+  "mood": "calm",
+  "data": {
+   "unit": "Day",
+   "cols": [
+    [
+     "apps",
+     "Applied"
+    ],
+    [
+     "views",
+     "Viewed"
+    ],
+    [
+     "calls",
+     "Calls"
+    ]
+   ]
+  },
+  "lines": [
+   {
+    "t": "Day 1. Josh full.",
+    "say": "Day one. जोश full.",
+    "do": [
+     {
+      "k": "day",
+      "n": 1,
+      "apps": 12,
+      "views": 0,
+      "calls": 0
+     }
+    ]
+   },
+   {
+    "t": "Day 10. 100 applications.",
+    "say": "Day ten. सौ applications.",
+    "do": [
+     {
+      "k": "day",
+      "n": 10,
+      "apps": 100,
+      "views": 6,
+      "calls": 0
+     }
+    ]
+   },
+   {
+    "t": "Zero call.",
+    "say": "Zero call.",
+    "do": [
+     {
+      "k": "change",
+      "text": "Same resume, 100 jobs",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "Day 11. Ek cheez badli.",
+    "say": "Day eleven. एक चीज़ बदली।",
+    "do": [
+     {
+      "k": "day",
+      "n": 11,
+      "apps": 100,
+      "views": 6,
+      "calls": 0
+     },
+     {
+      "k": "change",
+      "text": "Resume matched to each job"
+     }
+    ]
+   },
+   {
+    "t": "Day 20. Sirf 15 applications aur.",
+    "say": "Day twenty. सिर्फ़ पंद्रह applications और।",
+    "do": [
+     {
+      "k": "day",
+      "n": 20,
+      "apps": 115,
+      "views": 17,
+      "calls": 3
+     }
+    ]
+   },
+   {
+    "t": "Kam apply karo. Sahi apply karo.",
+    "say": "कम apply करो। सही apply करो।",
+    "do": [
+     {
+      "k": "big",
+      "text": "Kam. Par sahi."
+     }
+    ]
+   }
+  ],
+  "caption": "100 applications. 0 calls. Then one change. (A story, not a promise.)\n\nSend this to someone who needs it today.\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#JobHunt #JobSearchIndia #CorporateIndia #Naukri #ATSaathi",
+  "date": "2027-01-02",
+  "slot": "1453"
+ },
+ {
+  "id": "2027-01-03-0800-o01",
+  "studio": true,
+  "design": "offer",
+  "tag": "Offer detective",
+  "lang": "hi",
+  "mood": "tense",
+  "data": {
+   "title": "Offer letter",
+   "label": "CTC per year",
+   "total": 1200000,
+   "rows": [
+    [
+     "Variable pay",
+     120000
+    ],
+    [
+     "Employer PF",
+     72000
+    ],
+    [
+     "Gratuity",
+     28860
+    ],
+    [
+     "Your PF",
+     72000
+    ]
+   ]
+  },
+  "lines": [
+   {
+    "t": "12 lakh ka offer! Mahine ka 1 lakh?",
+    "say": "बारह लाख का offer! महीने का एक लाख?",
+    "do": [],
+    "hold": 1.5
+   },
+   {
+    "t": "Variable. Milega, agar milega.",
+    "say": "Variable. मिलेगा, अगर मिलेगा।",
+    "do": [
+     {
+      "k": "cut",
+      "i": 0
+     }
+    ]
+   },
+   {
+    "t": "Employer PF bhi isi mein hai.",
+    "say": "Employer P F भी इसी में है।",
+    "do": [
+     {
+      "k": "cut",
+      "i": 1
+     }
+    ]
+   },
+   {
+    "t": "Gratuity. Aaj nahi milegi.",
+    "say": "Gratuity. आज नहीं मिलेगी।",
+    "do": [
+     {
+      "k": "cut",
+      "i": 2
+     }
+    ]
+   },
+   {
+    "t": "Aur aapka apna PF.",
+    "say": "और आपका अपना P F.",
+    "do": [
+     {
+      "k": "cut",
+      "i": 3
+     }
+    ]
+   },
+   {
+    "t": "Haath mein, lagbhag 75 hazaar.",
+    "say": "हाथ में, लगभग पचहत्तर हज़ार।",
+    "do": [
+     {
+      "k": "total",
+      "label": "Per month, about",
+      "value": 75600
+     }
+    ]
+   },
+   {
+    "t": "Offer mein yeh poocha tha?",
+    "say": "Offer में यह पूछा था?",
+    "do": [
+     {
+      "k": "big",
+      "text": "Offer mein yeh poocha tha?"
+     }
+    ]
+   }
+  ],
+  "caption": "₹12 LPA is not ₹1 lakh a month\n\nWorked example, before income tax. Your split can differ, so ask HR for the monthly breakup.\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2027-01-03",
+  "slot": "0800"
+ },
+ {
+  "id": "2027-01-04-1711-p01",
+  "studio": true,
+  "design": "rapid",
+  "tag": "Shortlist or reject?",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "cards": [
+    [
+     "Rahul Sharma",
+     "Data Analyst",
+     "SQL, Power BI, 3 years"
+    ],
+    [
+     "CURRICULUM VITAE",
+     "Of Rahul Sharma",
+     "Address, father's name…"
+    ],
+    [
+     "Neha Verma",
+     "Seeking a challenging role",
+     "in a reputed company"
+    ],
+    [
+     "Imran Khan",
+     "Sales, B2B software",
+     "118% of target in 2025"
+    ]
+   ]
+  },
+  "lines": [
+   {
+    "t": "Shortlist or reject? Four resumes.",
+    "do": [
+     {
+      "k": "card",
+      "i": 0
+     }
+    ],
+    "hold": 1.4
+   },
+   {
+    "t": "Shortlist. Clear in two seconds.",
+    "do": [
+     {
+      "k": "verdict",
+      "ok": true,
+      "why": "Clear in 2 seconds"
+     }
+    ]
+   },
+   {
+    "t": "Next.",
+    "do": [
+     {
+      "k": "card",
+      "i": 1
+     }
+    ],
+    "hold": 1.25
+   },
+   {
+    "t": "Reject. Where is the job?",
+    "do": [
+     {
+      "k": "verdict",
+      "ok": false,
+      "why": "Where's the job?"
+     }
+    ]
+   },
+   {
+    "t": "Next.",
+    "do": [
+     {
+      "k": "card",
+      "i": 2
+     }
+    ],
+    "hold": 1.25
+   },
+   {
+    "t": "Reject. It says nothing.",
+    "do": [
+     {
+      "k": "verdict",
+      "ok": false,
+      "why": "Says nothing"
+     }
+    ]
+   },
+   {
+    "t": "Next.",
+    "do": [
+     {
+      "k": "card",
+      "i": 3
+     }
+    ],
+    "hold": 1.25
+   },
+   {
+    "t": "Shortlist. Proof on line three.",
+    "do": [
+     {
+      "k": "verdict",
+      "ok": true,
+      "why": "Proof on line 3"
+     }
+    ]
+   },
+   {
+    "t": "How many did you get right?",
+    "do": []
+   }
+  ],
+  "caption": "4 resumes, 5 seconds each\n\nHow many did you get right? 👇\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-04",
+  "slot": "1711"
+ },
+ {
+  "id": "2027-01-05-0824-s01",
+  "studio": true,
+  "design": "resume",
+  "tag": "Resume roast",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "name": "Rahul Sharma",
+   "title": "Fresher",
+   "sections": [
+    {
+     "h": "Objective",
+     "lines": [
+      "To work in a reputed organisation"
+     ]
+    },
+    {
+     "h": "About me",
+     "lines": [
+      "Hardworking team player",
+      "Quick learner, positive attitude"
+     ]
+    },
+    {
+     "h": "Projects",
+     "lines": [
+      "College project"
+     ]
+    },
+    {
+     "h": "Hobbies",
+     "lines": [
+      "Cricket, music, travelling"
+     ]
+    }
+   ],
+   "keywords": []
+  },
+  "lines": [
+   {
+    "t": "Let's roast a fresher resume.",
+    "do": [],
+    "hold": 1.2
+   },
+   {
+    "t": "Reputed organisation? Name one.",
+    "do": [
+     {
+      "k": "circle",
+      "id": "0.0"
+     },
+     {
+      "k": "strike",
+      "id": "0.0",
+      "after": 700
+     }
+    ]
+   },
+   {
+    "t": "Hardworking. Says who?",
+    "do": [
+     {
+      "k": "strike",
+      "id": "1.0"
+     }
+    ]
+   },
+   {
+    "t": "College project. Which one?",
+    "do": [
+     {
+      "k": "circle",
+      "id": "2.0"
+     }
+    ]
+   },
+   {
+    "t": "Now say what you built.",
+    "do": [
+     {
+      "k": "fix",
+      "text": "Attendance app in Python, used by 60 students",
+      "id": "2.0"
+     }
+    ]
+   },
+   {
+    "t": "And what you can use.",
+    "do": [
+     {
+      "k": "fix",
+      "text": "Python, SQL, Excel. Built 3 small apps",
+      "id": "1.0"
+     }
+    ]
+   },
+   {
+    "t": "Same fresher. Better resume.",
+    "do": [
+     {
+      "k": "stamp",
+      "text": "Shortlist"
+     },
+     {
+      "k": "big",
+      "text": "Roast yours next?",
+      "after": 900
+     }
+    ]
+   }
+  ],
+  "caption": "We roasted a fresher resume (and then fixed it)\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-05",
+  "slot": "0824"
+ },
+ {
+  "id": "2027-01-05-1212-s02",
+  "studio": true,
+  "design": "resume",
+  "tag": "Before and after",
+  "lang": "en",
+  "mood": "light",
+  "data": {
+   "name": "Neha Verma",
+   "title": "MIS Executive",
+   "sections": [
+    {
+     "h": "Experience",
+     "lines": [
+      "MIS Executive, 2023 to now",
+      "Responsible for daily reports",
+      "Handled Excel work",
+      "Worked with the sales team"
+     ]
+    },
+    {
+     "h": "Skills",
+     "lines": [
+      "Computer, internet, typing"
+     ]
+    },
+    {
+     "h": "Education",
+     "lines": [
+      "B.Com, 2022"
+     ]
+    }
+   ],
+   "keywords": [
+    "MIS",
+    "Power Query",
+    "pivot table",
+    "SQL",
+    "Power BI",
+    "Advanced Excel",
+    "automated",
+    "dashboard"
+   ]
+  },
+  "lines": [
+   {
+    "t": "This resume matches almost nothing.",
+    "do": [
+     {
+      "k": "found",
+      "n": 1,
+      "of": 8,
+      "id": "all",
+      "from": 0
+     }
+    ]
+   },
+   {
+    "t": "Responsible for. That's a duty, not a result.",
+    "do": [
+     {
+      "k": "strike",
+      "id": "0.1"
+     }
+    ]
+   },
+   {
+    "t": "Say how much, and for whom.",
+    "do": [
+     {
+      "k": "fix",
+      "text": "Automated daily MIS for 40 branches",
+      "id": "0.1"
+     }
+    ]
+   },
+   {
+    "t": "Excel work? Be specific.",
+    "do": [
+     {
+      "k": "fix",
+      "text": "Built Power Query and pivot table reports",
+      "id": "0.2"
+     }
+    ]
+   },
+   {
+    "t": "Name the tools they search for.",
+    "do": [
+     {
+      "k": "fix",
+      "text": "SQL, Power BI, Advanced Excel",
+      "id": "1.0"
+     }
+    ]
+   },
+   {
+    "t": "Same person. One hour later.",
+    "do": [
+     {
+      "k": "found",
+      "n": 7,
+      "of": 8,
+      "id": "all",
+      "from": 1
+     }
+    ]
+   },
+   {
+    "t": "Check yours free. Link in bio.",
+    "do": [
+     {
+      "k": "big",
+      "text": "What does yours score?"
+     }
+    ]
+   }
+  ],
+  "caption": "Same person. Same job. One hour of editing.\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-05",
+  "slot": "1212"
+ },
+ {
+  "id": "2027-01-05-1554-s06",
+  "studio": true,
+  "design": "resume",
+  "tag": "Shortlist or reject?",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "name": "Sunita Rao",
+   "title": "Accounts Executive",
+   "sections": [
+    {
+     "h": "Experience",
+     "lines": [
+      "Accounts Executive, 2017 to 2022",
+      "GST returns for 30 clients"
+     ]
+    },
+    {
+     "h": "Career break",
+     "lines": [
+      "2022 to 2024"
+     ]
+    },
+    {
+     "h": "Skills",
+     "lines": [
+      "Tally, Excel, GST"
+     ]
+    }
+   ],
+   "keywords": []
+  },
+  "lines": [
+   {
+    "t": "Two year gap. Shortlist, or reject?",
+    "do": [
+     {
+      "k": "circle",
+      "id": "1.0"
+     }
+    ]
+   },
+   {
+    "t": "",
+    "do": [
+     {
+      "k": "timer",
+      "n": 3
+     }
+    ],
+    "hold": 2.4
+   },
+   {
+    "t": "With an empty line? Risky.",
+    "do": [
+     {
+      "k": "stamp",
+      "text": "Hmm",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "Same gap. One honest line.",
+    "do": [
+     {
+      "k": "fix",
+      "text": "Family care. Finished Tally Prime course, 2024",
+      "id": "1.0"
+     }
+    ]
+   },
+   {
+    "t": "Now it's a reason, and proof.",
+    "do": [
+     {
+      "k": "stamp",
+      "text": "Shortlist"
+     }
+    ]
+   },
+   {
+    "t": "Gaps are normal. Silence isn't.",
+    "do": [
+     {
+      "k": "big",
+      "text": "Send this to someone returning to work"
+     }
+    ]
+   }
+  ],
+  "caption": "A 2 year gap. Would you shortlist her?\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-05",
+  "slot": "1554"
+ },
+ {
+  "id": "2027-01-05-1856-s03",
+  "studio": true,
+  "design": "resume",
+  "tag": "Delete these words",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "name": "Amit Joshi",
+   "title": "Operations Executive",
+   "sections": [
+    {
+     "h": "Summary",
+     "lines": [
+      "Dynamic, result-oriented professional",
+      "Hardworking and self-motivated",
+      "Excellent communication skills"
+     ]
+    },
+    {
+     "h": "Experience",
+     "lines": [
+      "Operations Executive, 2022 to now",
+      "Various tasks related to vendors",
+      "Duties included stock checking"
+     ]
+    }
+   ],
+   "keywords": []
+  },
+  "lines": [
+   {
+    "t": "Delete these words today.",
+    "do": []
+   },
+   {
+    "t": "Dynamic. Result oriented.",
+    "do": [
+     {
+      "k": "strike",
+      "id": "0.0"
+     }
+    ]
+   },
+   {
+    "t": "Hardworking. Self motivated.",
+    "do": [
+     {
+      "k": "strike",
+      "id": "0.1"
+     }
+    ]
+   },
+   {
+    "t": "Excellent communication.",
+    "do": [
+     {
+      "k": "strike",
+      "id": "0.2"
+     }
+    ]
+   },
+   {
+    "t": "Various. Duties included.",
+    "do": [
+     {
+      "k": "strike",
+      "id": "1.1"
+     },
+     {
+      "k": "strike",
+      "id": "1.2"
+     }
+    ]
+   },
+   {
+    "t": "Now write what happened.",
+    "do": [
+     {
+      "k": "fix",
+      "text": "Managed 14 vendors, cut delays by 5 days",
+      "id": "1.1"
+     }
+    ]
+   },
+   {
+    "t": "",
+    "do": [
+     {
+      "k": "fix",
+      "text": "Counted 2,000 items a month, 99% match",
+      "id": "1.2"
+     }
+    ],
+    "hold": 1.1
+   },
+   {
+    "t": "Which word is on your resume?",
+    "do": [
+     {
+      "k": "big",
+      "text": "Which one is on yours?"
+     }
+    ]
+   }
+  ],
+  "caption": "Words to delete from your resume today\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-05",
+  "slot": "1856"
+ },
+ {
+  "id": "2027-01-05-2145-h02",
+  "studio": true,
+  "design": "chat",
+  "tag": "HR trap",
+  "lang": "hi",
+  "mood": "tense",
+  "data": {
+   "who": "HR"
+  },
+  "lines": [
+   {
+    "t": "Send your last 3 payslips first.",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "Send your last 3 payslips first."
+     }
+    ]
+   },
+   {
+    "t": "Aapne turant bhej di.",
+    "say": "आपने तुरंत भेज दी।",
+    "do": [
+     {
+      "k": "out",
+      "text": "Sure, sending now"
+     }
+    ]
+   },
+   {
+    "t": "Ruko. Offer ki baat hui?",
+    "say": "रुको। Offer की बात हुई?",
+    "do": [
+     {
+      "k": "strike"
+     },
+     {
+      "k": "stamp",
+      "text": "Too early",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "Ab offer aapki purani salary se banega.",
+    "say": "अब offer आपकी पुरानी salary से बनेगा।",
+    "do": []
+   },
+   {
+    "t": "Pehle range, phir payslip.",
+    "say": "पहले range, फिर payslip.",
+    "do": [
+     {
+      "k": "better",
+      "text": "Happy to share once we agree on the range."
+     }
+    ]
+   },
+   {
+    "t": "Aapne kab bheji thi?",
+    "say": "आपने कब भेजी थी?",
+    "do": [
+     {
+      "k": "big",
+      "text": "Aapne kab bheji thi?"
+     }
+    ]
+   }
+  ],
+  "caption": "Payslips before the salary talk? Slow down.\n\nSave this before your next HR call. Check your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2027-01-05",
+  "slot": "2145"
+ },
+ {
+  "id": "2027-01-06-0754-a02",
+  "studio": true,
+  "design": "ab",
+  "tag": "Which gets the call?",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "q": "Which skill section wins?",
+   "items": [
+    [
+     "Skills",
+     "Hardworking, honest, punctual"
+    ],
+    [
+     "Skills",
+     "SQL, Power BI, Advanced Excel"
+    ]
+   ]
+  },
+  "lines": [
+   {
+    "t": "Which skill section wins? A, or B?",
+    "do": []
+   },
+   {
+    "t": "",
+    "do": [
+     {
+      "k": "timer",
+      "n": 3
+     }
+    ],
+    "hold": 2.35
+   },
+   {
+    "t": "B.",
+    "do": [
+     {
+      "k": "win",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "t": "Recruiters search for tools. Nobody searches for honest.",
+    "do": [
+     {
+      "k": "why",
+      "text": "Tools can be searched"
+     }
+    ]
+   },
+   {
+    "t": "What's in your skills section?",
+    "do": []
+   }
+  ],
+  "caption": "Nobody searches for \"honest\"\n\nA or B? Comment before you see the answer 👇\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-06",
+  "slot": "0754"
+ },
+ {
+  "id": "2027-01-06-1229-h04",
+  "studio": true,
+  "design": "chat",
+  "tag": "HR trap",
+  "lang": "hi",
+  "mood": "tense",
+  "data": {
+   "who": "HR"
+  },
+  "lines": [
+   {
+    "t": "Your current CTC is quite low.",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "Your current CTC is quite low."
+     }
+    ]
+   },
+   {
+    "t": "Aur aap sorry bol dete ho.",
+    "say": "और आप sorry बोल देते हो।",
+    "do": [
+     {
+      "k": "out",
+      "text": "Yes, sorry…"
+     }
+    ]
+   },
+   {
+    "t": "Sorry kis baat ka?",
+    "say": "Sorry किस बात का?",
+    "do": [
+     {
+      "k": "strike"
+     },
+     {
+      "k": "stamp",
+      "text": "Don't",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "Purani salary aapki value nahi hai.",
+    "say": "पुरानी salary आपकी value नहीं है।",
+    "do": []
+   },
+   {
+    "t": "Baat role ki karo, past ki nahi.",
+    "say": "बात role की करो, past की नहीं।",
+    "do": [
+     {
+      "k": "better",
+      "text": "Let's talk about what this role is worth."
+     }
+    ]
+   },
+   {
+    "t": "Yeh suna hai aapne?",
+    "say": "यह सुना है आपने?",
+    "do": [
+     {
+      "k": "big",
+      "text": "Yeh suna hai aapne?"
+     }
+    ]
+   }
+  ],
+  "caption": "Low current CTC is not your fault.\n\nSave this before your next HR call. Check your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2027-01-06",
+  "slot": "1229"
+ },
+ {
+  "id": "2027-01-06-1611-a03",
+  "studio": true,
+  "design": "ab",
+  "tag": "Which gets the call?",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "q": "Which email looks serious?",
+   "items": [
+    "coolboy_rahul99@mail.com",
+    "rahul.sharma@mail.com"
+   ]
+  },
+  "lines": [
+   {
+    "t": "Which email looks serious? A, or B?",
+    "do": []
+   },
+   {
+    "t": "",
+    "do": [
+     {
+      "k": "timer",
+      "n": 3
+     }
+    ],
+    "hold": 2.35
+   },
+   {
+    "t": "B.",
+    "do": [
+     {
+      "k": "win",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "t": "It takes two minutes to make a new one.",
+    "do": [
+     {
+      "k": "why",
+      "text": "Your email is the first line they read"
+     }
+    ]
+   },
+   {
+    "t": "Tag the cool boy.",
+    "do": []
+   }
+  ],
+  "caption": "Your email ID is on your resume. Look at it.\n\nA or B? Comment before you see the answer 👇\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-06",
+  "slot": "1611"
+ },
+ {
+  "id": "2027-01-06-1913-h05",
+  "studio": true,
+  "design": "chat",
+  "tag": "HR trap",
+  "lang": "hi",
+  "mood": "tense",
+  "data": {
+   "who": "HR"
+  },
+  "lines": [
+   {
+    "t": "90 days' notice? Too long for us.",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "90 days' notice? Too long for us."
+     }
+    ]
+   },
+   {
+    "t": "Aapne maan liya.",
+    "say": "आपने मान लिया।",
+    "do": [
+     {
+      "k": "out",
+      "text": "Okay, I understand"
+     }
+    ]
+   },
+   {
+    "t": "Itni jaldi haar gaye?",
+    "say": "इतनी जल्दी हार गए?",
+    "do": [
+     {
+      "k": "strike"
+     },
+     {
+      "k": "stamp",
+      "text": "Ask first",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "Notice kam ho sakta hai. Poochna padta hai.",
+    "say": "Notice कम हो सकता है। पूछना पड़ता है।",
+    "do": []
+   },
+   {
+    "t": "Early release poocho, aur buyout bhi.",
+    "say": "Early release पूछो, और buyout भी।",
+    "do": [
+     {
+      "k": "better",
+      "text": "I'll ask for early release. Would you support a buyout?"
+     }
+    ]
+   },
+   {
+    "t": "Aapka notice kitna hai?",
+    "say": "आपका notice कितना है?",
+    "do": [
+     {
+      "k": "big",
+      "text": "Aapka notice kitna hai?"
+     }
+    ]
+   }
+  ],
+  "caption": "90 days' notice isn't always the end.\n\nSave this before your next HR call. Check your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2027-01-06",
+  "slot": "1913"
+ },
+ {
+  "id": "2027-01-06-2115-j02",
+  "studio": true,
+  "design": "count",
+  "tag": "Job hunt truth",
+  "lang": "hi",
+  "mood": "light",
+  "data": {
+   "unit": "Applied in 2026",
+   "cols": [
+    [
+     "apps",
+     "Application"
+    ],
+    [
+     "replies",
+     "Replies in 6 months"
+    ]
+   ]
+  },
+  "lines": [
+   {
+    "t": "March mein apply kiya.",
+    "say": "March में apply किया।",
+    "do": [
+     {
+      "k": "day",
+      "n": 2026,
+      "apps": 1,
+      "replies": 0
+     }
+    ]
+   },
+   {
+    "t": "June. Koi jawab nahi.",
+    "say": "June. कोई जवाब नहीं।",
+    "do": [
+     {
+      "k": "change",
+      "text": "June: no reply",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "November mein mail aaya.",
+    "say": "November में mail आया।",
+    "do": [
+     {
+      "k": "change",
+      "text": "November: we regret to inform you",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "Tab tak job lag chuki thi.",
+    "say": "तब तक job लग चुकी थी।",
+    "do": [
+     {
+      "k": "change",
+      "text": "August: already hired elsewhere"
+     }
+    ]
+   },
+   {
+    "t": "Unka jawab, aapki value nahi hai.",
+    "say": "उनका जवाब, आपकी value नहीं है।",
+    "do": [
+     {
+      "k": "big",
+      "text": "Aapka sabse late reply?"
+     }
+    ]
+   }
+  ],
+  "caption": "Applied in March. Rejected in November.\n\nSend this to someone who needs it today.\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#JobHunt #JobSearchIndia #CorporateIndia #Naukri #ATSaathi",
+  "date": "2027-01-06",
+  "slot": "2115"
+ },
+ {
+  "id": "2027-01-07-0811-h06",
+  "studio": true,
+  "design": "chat",
+  "tag": "HR trap",
+  "lang": "hi",
+  "mood": "tense",
+  "data": {
+   "who": "HR"
+  },
+  "lines": [
+   {
+    "t": "Why are you leaving?",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "Why are you leaving?"
+     }
+    ]
+   },
+   {
+    "t": "Aapne sach bol diya.",
+    "say": "आपने सच बोल दिया।",
+    "do": [
+     {
+      "k": "out",
+      "text": "My manager is toxic"
+     }
+    ]
+   },
+   {
+    "t": "Sach hai. Par yahan mat bolo.",
+    "say": "सच है। पर यहाँ मत बोलो।",
+    "do": [
+     {
+      "k": "strike"
+     },
+     {
+      "k": "stamp",
+      "text": "Not here",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "Unhe lagega, kal hamare baare mein bolega.",
+    "say": "उन्हें लगेगा, कल हमारे बारे में बोलेगा।",
+    "do": []
+   },
+   {
+    "t": "Peeche ki nahi, aage ki baat karo.",
+    "say": "पीछे की नहीं, आगे की बात करो।",
+    "do": [
+     {
+      "k": "better",
+      "text": "I've grown here. Now I want bigger problems to solve."
+     }
+    ]
+   },
+   {
+    "t": "Asli reason kya tha?",
+    "say": "असली reason क्या था?",
+    "do": [
+     {
+      "k": "big",
+      "text": "Asli reason kya tha?"
+     }
+    ]
+   }
+  ],
+  "caption": "The honest answer that costs you the job\n\nSave this before your next HR call. Check your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2027-01-07",
+  "slot": "0811"
+ },
+ {
+  "id": "2027-01-07-1246-f02",
+  "studio": true,
+  "design": "filter",
+  "tag": "Inside the recruiter's screen",
+  "lang": "hi",
+  "mood": "tense",
+  "data": {
+   "role": "Accountant",
+   "total": 240,
+   "rows": [
+    {
+     "name": "You",
+     "skills": "Accounting software, tax work",
+     "out": 1,
+     "you": true
+    },
+    {
+     "name": "Mehul",
+     "skills": "Tally, GST, TDS"
+    },
+    {
+     "name": "Farah",
+     "skills": "Tally, GST"
+    },
+    {
+     "name": "Joseph",
+     "skills": "Tally",
+     "out": 2
+    },
+    {
+     "name": "Lata",
+     "skills": "Busy, billing",
+     "out": 1
+    }
+   ]
+  },
+  "lines": [
+   {
+    "t": "Aap Tally pe din raat kaam karte ho.",
+    "say": "आप Tally पे दिन रात काम करते हो।",
+    "do": []
+   },
+   {
+    "t": "Resume mein likha: accounting software.",
+    "say": "Resume में लिखा, accounting software.",
+    "do": []
+   },
+   {
+    "t": "Recruiter ne search kiya: Tally.",
+    "say": "Recruiter ने search किया, Tally.",
+    "do": [
+     {
+      "k": "filter",
+      "text": "Tally",
+      "left": 71
+     }
+    ]
+   },
+   {
+    "t": "Aap gaye.",
+    "say": "आप गए।",
+    "do": [
+     {
+      "k": "stamp",
+      "text": "Gone",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "Phir GST.",
+    "say": "फिर G S T.",
+    "do": [
+     {
+      "k": "filter",
+      "text": "Tally + GST",
+      "left": 18
+     }
+    ]
+   },
+   {
+    "t": "Do shabd. Bas itna farak.",
+    "say": "दो शब्द। बस इतना फ़र्क।",
+    "do": [
+     {
+      "k": "big",
+      "text": "Aapka resume check karo, free"
+     }
+    ]
+   }
+  ],
+  "caption": "\"Accounting software\" vs \"Tally\": one word, one job\n\nExample screen with invented people. Real systems differ.\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-07",
+  "slot": "1246"
+ },
+ {
+  "id": "2027-01-07-1541-o02",
+  "studio": true,
+  "design": "offer",
+  "tag": "Offer detective",
+  "lang": "hi",
+  "mood": "tense",
+  "data": {
+   "title": "Offer letter",
+   "label": "CTC per year",
+   "total": 600000,
+   "rows": [
+    [
+     "Variable pay",
+     60000
+    ],
+    [
+     "Employer PF",
+     36000
+    ],
+    [
+     "Gratuity",
+     14430
+    ],
+    [
+     "Your PF",
+     36000
+    ]
+   ]
+  },
+  "lines": [
+   {
+    "t": "6 lakh. Matlab 50 hazaar mahina?",
+    "say": "छह लाख। मतलब पचास हज़ार महीना?",
+    "do": [],
+    "hold": 1.5
+   },
+   {
+    "t": "Pehle variable hatao.",
+    "say": "पहले variable हटाओ।",
+    "do": [
+     {
+      "k": "cut",
+      "i": 0
+     }
+    ]
+   },
+   {
+    "t": "Phir company ka PF.",
+    "say": "फिर company का P F.",
+    "do": [
+     {
+      "k": "cut",
+      "i": 1
+     }
+    ]
+   },
+   {
+    "t": "Phir gratuity.",
+    "say": "फिर gratuity.",
+    "do": [
+     {
+      "k": "cut",
+      "i": 2
+     }
+    ]
+   },
+   {
+    "t": "Aur aapka PF.",
+    "say": "और आपका P F.",
+    "do": [
+     {
+      "k": "cut",
+      "i": 3
+     }
+    ]
+   },
+   {
+    "t": "Bacha lagbhag 37,800.",
+    "say": "बचा, लगभग सैंतीस हज़ार आठ सौ।",
+    "do": [
+     {
+      "k": "total",
+      "label": "Per month, about",
+      "value": 37800
+     }
+    ]
+   },
+   {
+    "t": "Pehli job wale ko bhejo",
+    "say": "पहली job वाले को भेजो।",
+    "do": [
+     {
+      "k": "big",
+      "text": "Pehli job wale ko bhejo"
+     }
+    ]
+   }
+  ],
+  "caption": "First job? ₹6 LPA is not ₹50,000 a month\n\nWorked example, before income tax. Your split can differ, so ask HR for the monthly breakup.\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2027-01-07",
+  "slot": "1541"
+ },
+ {
+  "id": "2027-01-07-1843-p02",
+  "studio": true,
+  "design": "rapid",
+  "tag": "Shortlist or reject?",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "cards": [
+    [
+     "Pooja Iyer",
+     "Content Writer",
+     "SEO, 40 articles, WordPress"
+    ],
+    [
+     "Arjun",
+     "Rockstar Ninja Developer",
+     "Coding is my passion"
+    ],
+    [
+     "Farah Ali",
+     "Accountant, GST and Tally",
+     "30 clients, 5 years"
+    ],
+    [
+     "Dev Patel",
+     "Fresher",
+     "Knows MS Office"
+    ]
+   ]
+  },
+  "lines": [
+   {
+    "t": "Shortlist or reject? Four resumes.",
+    "do": [
+     {
+      "k": "card",
+      "i": 0
+     }
+    ],
+    "hold": 1.4
+   },
+   {
+    "t": "Shortlist. Tools and numbers.",
+    "do": [
+     {
+      "k": "verdict",
+      "ok": true,
+      "why": "Tools + numbers"
+     }
+    ]
+   },
+   {
+    "t": "Next.",
+    "do": [
+     {
+      "k": "card",
+      "i": 1
+     }
+    ],
+    "hold": 1.25
+   },
+   {
+    "t": "Reject. Ninja of what?",
+    "do": [
+     {
+      "k": "verdict",
+      "ok": false,
+      "why": "Ninja of what?"
+     }
+    ]
+   },
+   {
+    "t": "Next.",
+    "do": [
+     {
+      "k": "card",
+      "i": 2
+     }
+    ],
+    "hold": 1.25
+   },
+   {
+    "t": "Shortlist. Exactly the job.",
+    "do": [
+     {
+      "k": "verdict",
+      "ok": true,
+      "why": "Exactly the job"
+     }
+    ]
+   },
+   {
+    "t": "Next.",
+    "do": [
+     {
+      "k": "card",
+      "i": 3
+     }
+    ],
+    "hold": 1.25
+   },
+   {
+    "t": "Not yet. Show one project.",
+    "do": [
+     {
+      "k": "verdict",
+      "ok": false,
+      "why": "Show one project"
+     }
+    ]
+   },
+   {
+    "t": "What does your top line say?",
+    "do": []
+   }
+  ],
+  "caption": "Rockstar Ninja Developer: shortlist or reject?\n\nHow many did you get right? 👇\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-07",
+  "slot": "1843"
+ },
+ {
+  "id": "2027-01-07-2132-h07",
+  "studio": true,
+  "design": "chat",
+  "tag": "HR trap",
+  "lang": "hi",
+  "mood": "tense",
+  "data": {
+   "who": "HR"
+  },
+  "lines": [
+   {
+    "t": "Any other offers in hand?",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "Any other offers in hand?"
+     }
+    ]
+   },
+   {
+    "t": "Aapne bola: nahi.",
+    "say": "आपने बोला, नहीं।",
+    "do": [
+     {
+      "k": "out",
+      "text": "No, nothing"
+     }
+    ]
+   },
+   {
+    "t": "Ab unhe koi jaldi nahi hai.",
+    "say": "अब उन्हें कोई जल्दी नहीं है।",
+    "do": [
+     {
+      "k": "strike"
+     },
+     {
+      "k": "stamp",
+      "text": "No rush now",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "Jhooth mat bolo. Par sahi tarah bolo.",
+    "say": "झूठ मत बोलो। पर सही तरह बोलो।",
+    "do": []
+   },
+   {
+    "t": "Interviews chal rahe hain, toh batao.",
+    "say": "Interviews चल रहे हैं, तो बताओ।",
+    "do": [
+     {
+      "k": "better",
+      "text": "I'm interviewing, but this role is my first choice."
+     }
+    ]
+   },
+   {
+    "t": "Aap kya bolte?",
+    "say": "आप क्या बोलते?",
+    "do": [
+     {
+      "k": "big",
+      "text": "Aap kya bolte?"
+     }
+    ]
+   }
+  ],
+  "caption": "\"Any other offers?\" Say this, only if it's true.\n\nSave this before your next HR call. Check your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2027-01-07",
+  "slot": "2132"
+ },
+ {
+  "id": "2027-01-08-0828-a04",
+  "studio": true,
+  "design": "ab",
+  "tag": "Which gets the call?",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "q": "Which file name gets opened?",
+   "items": [
+    "Resume_final_new(3).pdf",
+    "Rahul_Sharma_Data_Analyst.pdf"
+   ]
+  },
+  "lines": [
+   {
+    "t": "Which file name gets opened? A, or B?",
+    "do": []
+   },
+   {
+    "t": "",
+    "do": [
+     {
+      "k": "timer",
+      "n": 3
+     }
+    ],
+    "hold": 2.35
+   },
+   {
+    "t": "B.",
+    "do": [
+     {
+      "k": "win",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "t": "They download hundreds. Make yours easy to find.",
+    "do": [
+     {
+      "k": "why",
+      "text": "Name + role"
+     }
+    ]
+   },
+   {
+    "t": "Rename yours now.",
+    "do": []
+   }
+  ],
+  "caption": "Rename your resume. It takes 5 seconds.\n\nA or B? Comment before you see the answer 👇\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-08",
+  "slot": "0828"
+ },
+ {
+  "id": "2027-01-08-1216-h08",
+  "studio": true,
+  "design": "chat",
+  "tag": "HR trap",
+  "lang": "hi",
+  "mood": "tense",
+  "data": {
+   "who": "HR"
+  },
+  "lines": [
+   {
+    "t": "Saturdays are working. Okay?",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "Saturdays are working. Okay?"
+     }
+    ]
+   },
+   {
+    "t": "Aur aapne haan bol diya.",
+    "say": "और आपने हाँ बोल दिया।",
+    "do": [
+     {
+      "k": "out",
+      "text": "No problem"
+     }
+    ]
+   },
+   {
+    "t": "Har Saturday? Poocha bhi nahi.",
+    "say": "हर Saturday? पूछा भी नहीं।",
+    "do": [
+     {
+      "k": "strike"
+     },
+     {
+      "k": "stamp",
+      "text": "Ask first",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "Join karne ke baad poochoge, toh late hai.",
+    "say": "Join करने के बाद पूछोगे, तो late है।",
+    "do": []
+   },
+   {
+    "t": "Haan bolne se pehle, yeh do sawaal.",
+    "say": "हाँ बोलने से पहले, यह दो सवाल।",
+    "do": [
+     {
+      "k": "better",
+      "text": "Is it every week? Is there a comp-off?"
+     }
+    ]
+   },
+   {
+    "t": "Aapka Saturday off hai?",
+    "say": "आपका Saturday off है?",
+    "do": [
+     {
+      "k": "big",
+      "text": "Aapka Saturday off hai?"
+     }
+    ]
+   }
+  ],
+  "caption": "Ask these 2 questions before you say yes to Saturdays\n\nSave this before your next HR call. Check your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2027-01-08",
+  "slot": "1216"
+ },
+ {
+  "id": "2027-01-08-1558-a05",
+  "studio": true,
+  "design": "ab",
+  "tag": "Which gets the call?",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "q": "Which fresher gets the interview?",
+   "items": [
+    [
+     "B.Tech, 8.6 CGPA",
+     "No projects listed"
+    ],
+    [
+     "B.Tech, 7.1 CGPA",
+     "3 projects with links"
+    ]
+   ]
+  },
+  "lines": [
+   {
+    "t": "Which fresher gets the interview? A, or B?",
+    "do": []
+   },
+   {
+    "t": "",
+    "do": [
+     {
+      "k": "timer",
+      "n": 3
+     }
+    ],
+    "hold": 2.35
+   },
+   {
+    "t": "B.",
+    "do": [
+     {
+      "k": "win",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "t": "For many jobs, something you built says more than one mark.",
+    "do": [
+     {
+      "k": "why",
+      "text": "Proof beats marks"
+     }
+    ]
+   },
+   {
+    "t": "Send this to a fresher.",
+    "do": []
+   }
+  ],
+  "caption": "8.6 CGPA or 3 real projects?\n\nA or B? Comment before you see the answer 👇\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-08",
+  "slot": "1558"
+ },
+ {
+  "id": "2027-01-08-1900-h09",
+  "studio": true,
+  "design": "chat",
+  "tag": "HR trap",
+  "lang": "hi",
+  "mood": "tense",
+  "data": {
+   "who": "HR"
+  },
+  "lines": [
+   {
+    "t": "This offer is only valid today.",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "This offer is only valid today."
+     }
+    ]
+   },
+   {
+    "t": "Aapne dar ke accept kar liya.",
+    "say": "आपने डर के accept कर लिया।",
+    "do": [
+     {
+      "k": "out",
+      "text": "Okay, accepting!"
+     }
+    ]
+   },
+   {
+    "t": "Yeh pressure hai.",
+    "say": "यह pressure है।",
+    "do": [
+     {
+      "k": "strike"
+     },
+     {
+      "k": "stamp",
+      "text": "Wait",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "Achhi company ek din ruk sakti hai.",
+    "say": "अच्छी company एक दिन रुक सकती है।",
+    "do": []
+   },
+   {
+    "t": "Time maango. Seedha, aur politely.",
+    "say": "Time माँगो। सीधा, और politely.",
+    "do": [
+     {
+      "k": "better",
+      "text": "Thank you! I'll confirm by tomorrow evening."
+     }
+    ]
+   },
+   {
+    "t": "Kabhi aisa hua hai?",
+    "say": "कभी ऐसा हुआ है?",
+    "do": [
+     {
+      "k": "big",
+      "text": "Kabhi aisa hua hai?"
+     }
+    ]
+   }
+  ],
+  "caption": "\"Offer valid only today.\" Breathe.\n\nSave this before your next HR call. Check your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2027-01-08",
+  "slot": "1900"
+ },
+ {
+  "id": "2027-01-08-2149-j03",
+  "studio": true,
+  "design": "count",
+  "tag": "Job hunt truth",
+  "lang": "hi",
+  "mood": "calm",
+  "data": {
+   "unit": "Hour",
+   "cols": [
+    [
+     "apps",
+     "Easy Apply"
+    ],
+    [
+     "ref",
+     "Real messages"
+    ]
+   ]
+  },
+  "lines": [
+   {
+    "t": "50 Easy Apply. Ek ghante mein.",
+    "say": "पचास Easy Apply. एक घंटे में।",
+    "do": [
+     {
+      "k": "day",
+      "n": 1,
+      "apps": 50,
+      "ref": 0,
+      "calls": 0
+     }
+    ]
+   },
+   {
+    "t": "Aur 50 log bhi yahi kar rahe hain.",
+    "say": "और बाकी लोग भी यही कर रहे हैं।",
+    "do": [
+     {
+      "k": "change",
+      "text": "Everyone clicks the same button",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "Ab ek ghanta aise lagao.",
+    "say": "अब एक घंटा ऐसे लगाओ।",
+    "do": [
+     {
+      "k": "change",
+      "text": "5 matched resumes"
+     }
+    ]
+   },
+   {
+    "t": "Paanch message, sahi logon ko.",
+    "say": "पाँच message, सही लोगों को।",
+    "do": [
+     {
+      "k": "day",
+      "n": 2,
+      "apps": 5,
+      "ref": 5
+     },
+     {
+      "k": "change",
+      "text": "5 messages to real people"
+     }
+    ]
+   },
+   {
+    "t": "Kaunsa ghanta behtar hai?",
+    "say": "कौन सा घंटा बेहतर है?",
+    "do": [
+     {
+      "k": "big",
+      "text": "Aap kaunsa karte ho?"
+     }
+    ]
+   }
+  ],
+  "caption": "1 hour of job hunting: which one is yours?\n\nSend this to someone who needs it today.\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#JobHunt #JobSearchIndia #CorporateIndia #Naukri #ATSaathi",
+  "date": "2027-01-08",
+  "slot": "2149"
+ },
+ {
+  "id": "2027-01-09-0758-h10",
+  "studio": true,
+  "design": "chat",
+  "tag": "HR trap",
+  "lang": "hi",
+  "mood": "tense",
+  "data": {
+   "who": "HR"
+  },
+  "lines": [
+   {
+    "t": "We'll discuss salary in the last round.",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "We'll discuss salary in the last round."
+     }
+    ]
+   },
+   {
+    "t": "Aapne bola: theek hai.",
+    "say": "आपने बोला, ठीक है।",
+    "do": [
+     {
+      "k": "out",
+      "text": "Sure, no issue"
+     }
+    ]
+   },
+   {
+    "t": "Paanch round, phir pata chala: budget kam hai.",
+    "say": "पाँच round, फिर पता चला, budget कम है।",
+    "do": [
+     {
+      "k": "strike"
+     },
+     {
+      "k": "stamp",
+      "text": "Ask now",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "Aapka time bhi keemti hai.",
+    "say": "आपका time भी कीमती है।",
+    "do": []
+   },
+   {
+    "t": "Pehle hi range pooch lo.",
+    "say": "पहले ही range पूछ लो।",
+    "do": [
+     {
+      "k": "better",
+      "text": "Could you share a range, so we save time?"
+     }
+    ]
+   },
+   {
+    "t": "Kitne round ke baad pata chala?",
+    "say": "कितने round के बाद पता चला?",
+    "do": [
+     {
+      "k": "big",
+      "text": "Kitne round ke baad pata chala?"
+     }
+    ]
+   }
+  ],
+  "caption": "5 rounds. Then they tell you the salary.\n\nSave this before your next HR call. Check your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2027-01-09",
+  "slot": "0758"
+ },
+ {
+  "id": "2027-01-09-1233-a06",
+  "studio": true,
+  "design": "ab",
+  "tag": "Which gets the call?",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "q": "Which summary is better?",
+   "items": [
+    "Seeking a challenging role in a reputed company",
+    "Accountant, 5 years. GST, Tally and audits for 30 clients"
+   ]
+  },
+  "lines": [
+   {
+    "t": "Which summary is better? A, or B?",
+    "do": []
+   },
+   {
+    "t": "",
+    "do": [
+     {
+      "k": "timer",
+      "n": 3
+     }
+    ],
+    "hold": 2.35
+   },
+   {
+    "t": "B.",
+    "do": [
+     {
+      "k": "win",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "t": "The first one is about you. The second is for them.",
+    "do": [
+     {
+      "k": "why",
+      "text": "What you offer, not what you want"
+     }
+    ]
+   },
+   {
+    "t": "Read your first line again.",
+    "do": []
+   }
+  ],
+  "caption": "The first line of your resume is for them, not for you\n\nA or B? Comment before you see the answer 👇\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-09",
+  "slot": "1233"
+ },
+ {
+  "id": "2027-01-09-1528-h11",
+  "studio": true,
+  "design": "chat",
+  "tag": "HR trap",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "who": "Interviewer"
+  },
+  "lines": [
+   {
+    "t": "Tell me about yourself.",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "Tell me about yourself."
+     }
+    ]
+   },
+   {
+    "t": "You start with your name.",
+    "do": [
+     {
+      "k": "out",
+      "text": "Myself Rahul, from Pune…"
+     }
+    ]
+   },
+   {
+    "t": "They stopped listening.",
+    "do": [
+     {
+      "k": "strike"
+     },
+     {
+      "k": "stamp",
+      "text": "Boring",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "Your resume already has your name and city.",
+    "do": []
+   },
+   {
+    "t": "Start with your work. Then one result.",
+    "do": [
+     {
+      "k": "better",
+      "text": "I run reports for 40 branches. I cut 2 days of work to 2 hours."
+     }
+    ]
+   },
+   {
+    "t": "What's your first line?",
+    "do": [
+     {
+      "k": "big",
+      "text": "What's your first line?"
+     }
+    ]
+   }
+  ],
+  "caption": "Your first 10 seconds decide the interview\n\nSave this before your next HR call. Check your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2027-01-09",
+  "slot": "1528"
+ },
+ {
+  "id": "2027-01-09-1830-f03",
+  "studio": true,
+  "design": "filter",
+  "tag": "Inside the recruiter's screen",
+  "lang": "hi",
+  "mood": "tense",
+  "data": {
+   "role": "HR Executive",
+   "total": 188,
+   "rows": [
+    {
+     "name": "Kavya",
+     "skills": "Recruitment, payroll, HRMS"
+    },
+    {
+     "name": "Nikhil",
+     "skills": "Recruitment",
+     "out": 1
+    },
+    {
+     "name": "You",
+     "skills": "People management, hiring",
+     "out": 1,
+     "you": true
+    },
+    {
+     "name": "Sara",
+     "skills": "Payroll, HRMS",
+     "out": 2
+    },
+    {
+     "name": "Om",
+     "skills": "Payroll, recruitment, HRMS"
+    }
+   ]
+  },
+  "lines": [
+   {
+    "t": "HR ki job. Aur HR hi reject ho gaya.",
+    "say": "H R की job. और H R ही reject हो गया।",
+    "do": []
+   },
+   {
+    "t": "Filter: payroll.",
+    "say": "Filter, payroll.",
+    "do": [
+     {
+      "k": "filter",
+      "text": "Payroll",
+      "left": 46
+     }
+    ]
+   },
+   {
+    "t": "Aapne likha: people management.",
+    "say": "आपने लिखा, people management.",
+    "do": [
+     {
+      "k": "stamp",
+      "text": "Not found",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "Filter: recruitment.",
+    "say": "Filter, recruitment.",
+    "do": [
+     {
+      "k": "filter",
+      "text": "Payroll + Recruitment",
+      "left": 12
+     }
+    ]
+   },
+   {
+    "t": "JD ke shabd use karo. Sach hon toh.",
+    "say": "J D के शब्द use करो। सच हों तो।",
+    "do": [
+     {
+      "k": "big",
+      "text": "JD ke shabd, aapka sach"
+     }
+    ]
+   }
+  ],
+  "caption": "Even HR gets filtered out\n\nExample screen with invented people. Real systems differ.\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-09",
+  "slot": "1830"
+ },
+ {
+  "id": "2027-01-09-2119-h12",
+  "studio": true,
+  "design": "chat",
+  "tag": "HR trap",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "who": "Interviewer"
+  },
+  "lines": [
+   {
+    "t": "What's your biggest weakness?",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "What's your biggest weakness?"
+     }
+    ]
+   },
+   {
+    "t": "You say: I'm a perfectionist.",
+    "do": [
+     {
+      "k": "out",
+      "text": "I'm a perfectionist"
+     }
+    ]
+   },
+   {
+    "t": "Everyone says that.",
+    "do": [
+     {
+      "k": "strike"
+     },
+     {
+      "k": "stamp",
+      "text": "Heard it",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "They want to know if you can improve.",
+    "do": []
+   },
+   {
+    "t": "One real problem, and how you fixed it.",
+    "do": [
+     {
+      "k": "better",
+      "text": "I said yes to everything. Now I ask for the deadline first."
+     }
+    ]
+   },
+   {
+    "t": "What's yours?",
+    "do": [
+     {
+      "k": "big",
+      "text": "What's yours?"
+     }
+    ]
+   }
+  ],
+  "caption": "Please stop saying \"I'm a perfectionist\"\n\nSave this before your next HR call. Check your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2027-01-09",
+  "slot": "2119"
+ },
+ {
+  "id": "2027-01-10-0815-o03",
+  "studio": true,
+  "design": "offer",
+  "tag": "Offer detective",
+  "lang": "hi",
+  "mood": "tense",
+  "data": {
+   "title": "Offer letter",
+   "label": "\"Total package\"",
+   "total": 1400000,
+   "rows": [
+    [
+     "Joining bonus, once",
+     100000
+    ],
+    [
+     "Variable pay",
+     280000
+    ],
+    [
+     "Shares, over 4 years",
+     200000
+    ]
+   ]
+  },
+  "lines": [
+   {
+    "t": "14 lakh ka package. Sach mein?",
+    "say": "चौदह लाख का package. सच में?",
+    "do": [],
+    "hold": 1.4
+   },
+   {
+    "t": "Joining bonus. Sirf ek baar.",
+    "say": "Joining bonus. सिर्फ़ एक बार।",
+    "do": [
+     {
+      "k": "cut",
+      "i": 0
+     }
+    ]
+   },
+   {
+    "t": "Variable. Target pe depend.",
+    "say": "Variable. Target पे depend.",
+    "do": [
+     {
+      "k": "cut",
+      "i": 1
+     }
+    ]
+   },
+   {
+    "t": "Shares. Abhi nahi, saalon mein.",
+    "say": "Shares. अभी नहीं, सालों में।",
+    "do": [
+     {
+      "k": "cut",
+      "i": 2
+     }
+    ]
+   },
+   {
+    "t": "Pakka sirf 8 lakh 20 hazaar.",
+    "say": "पक्का सिर्फ़ आठ लाख बीस हज़ार।",
+    "do": [
+     {
+      "k": "total",
+      "label": "Fixed pay per year",
+      "value": 820000
+     }
+    ]
+   },
+   {
+    "t": "Hamesha poocho: fixed kitna hai?",
+    "say": "हमेशा पूछो, fixed कितना है?",
+    "do": [
+     {
+      "k": "big",
+      "text": "Hamesha poocho: fixed kitna hai?"
+     }
+    ]
+   }
+  ],
+  "caption": "₹14 LPA package. ₹8.2 lakh fixed.\n\nWorked example, before income tax. Your split can differ, so ask HR for the monthly breakup.\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2027-01-10",
+  "slot": "0815"
+ },
+ {
+  "id": "2027-01-10-1203-p03",
+  "studio": true,
+  "design": "rapid",
+  "tag": "Shortlist or reject?",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "cards": [
+    [
+     "Kavya Rao",
+     "HR Executive",
+     "Payroll for 400 people"
+    ],
+    [
+     "Om Joshi",
+     "Open to any role",
+     "Any location, any salary"
+    ],
+    [
+     "Sara Thomas",
+     "Back after 2 years",
+     "Tally Prime course, 2026"
+    ],
+    [
+     "Vikas",
+     "vikas_the_king@mail.com",
+     "Java Developer"
+    ]
+   ]
+  },
+  "lines": [
+   {
+    "t": "Shortlist or reject? Four resumes.",
+    "do": [
+     {
+      "k": "card",
+      "i": 0
+     }
+    ],
+    "hold": 1.4
+   },
+   {
+    "t": "Shortlist. One number did it.",
+    "do": [
+     {
+      "k": "verdict",
+      "ok": true,
+      "why": "One number did it"
+     }
+    ]
+   },
+   {
+    "t": "Next.",
+    "do": [
+     {
+      "k": "card",
+      "i": 1
+     }
+    ],
+    "hold": 1.25
+   },
+   {
+    "t": "Reject. Any role means no role.",
+    "do": [
+     {
+      "k": "verdict",
+      "ok": false,
+      "why": "Any = none"
+     }
+    ]
+   },
+   {
+    "t": "Next.",
+    "do": [
+     {
+      "k": "card",
+      "i": 2
+     }
+    ],
+    "hold": 1.25
+   },
+   {
+    "t": "Shortlist. Honest, and ready.",
+    "do": [
+     {
+      "k": "verdict",
+      "ok": true,
+      "why": "Honest and ready"
+     }
+    ]
+   },
+   {
+    "t": "Next.",
+    "do": [
+     {
+      "k": "card",
+      "i": 3
+     }
+    ],
+    "hold": 1.25
+   },
+   {
+    "t": "Good skills. Change that email.",
+    "do": [
+     {
+      "k": "verdict",
+      "ok": false,
+      "why": "Change the email"
+     }
+    ]
+   },
+   {
+    "t": "Which one is you?",
+    "do": []
+   }
+  ],
+  "caption": "\"Open to any role\" and 3 more\n\nHow many did you get right? 👇\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-10",
+  "slot": "1203"
+ },
+ {
+  "id": "2027-01-10-1545-s09",
+  "studio": true,
+  "design": "resume",
+  "tag": "Resume roast",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "name": "Vikas Patel",
+   "title": "Resume final new 2",
+   "sections": [
+    {
+     "h": "Personal details",
+     "lines": [
+      "Father's name: M. Patel",
+      "Date of birth: 4 May 1999",
+      "Marital status: Single"
+     ]
+    },
+    {
+     "h": "Declaration",
+     "lines": [
+      "I hereby declare the above is true"
+     ]
+    },
+    {
+     "h": "Experience",
+     "lines": [
+      "Java Developer, 2023 to now"
+     ]
+    }
+   ],
+   "keywords": []
+  },
+  "lines": [
+   {
+    "t": "It's 2027. Remove these.",
+    "do": []
+   },
+   {
+    "t": "Father's name.",
+    "do": [
+     {
+      "k": "strike",
+      "id": "0.0"
+     }
+    ]
+   },
+   {
+    "t": "Birthday.",
+    "do": [
+     {
+      "k": "strike",
+      "id": "0.1"
+     }
+    ]
+   },
+   {
+    "t": "Marital status? For a Java job?",
+    "do": [
+     {
+      "k": "strike",
+      "id": "0.2"
+     }
+    ]
+   },
+   {
+    "t": "The declaration. Nobody reads it.",
+    "do": [
+     {
+      "k": "strike",
+      "id": "1.0"
+     }
+    ]
+   },
+   {
+    "t": "And your best work is at the bottom.",
+    "do": [
+     {
+      "k": "circle",
+      "id": "2.0"
+     }
+    ]
+   },
+   {
+    "t": "Put it on top. Give it the space.",
+    "do": [
+     {
+      "k": "big",
+      "text": "What else should go?"
+     }
+    ]
+   }
+  ],
+  "caption": "4 things to remove from an Indian resume in 2027\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-10",
+  "slot": "1545"
+ },
+ {
+  "id": "2027-01-10-1847-s07",
+  "studio": true,
+  "design": "resume",
+  "tag": "Before and after",
+  "lang": "en",
+  "mood": "light",
+  "data": {
+   "name": "Imran Khan",
+   "title": "Sales Executive",
+   "sections": [
+    {
+     "h": "Experience",
+     "lines": [
+      "Sales Executive, 2021 to now",
+      "Achieved targets",
+      "Met many clients",
+      "Did follow-ups"
+     ]
+    },
+    {
+     "h": "Skills",
+     "lines": [
+      "Sales, marketing, MS Office"
+     ]
+    }
+   ],
+   "keywords": [
+    "target",
+    "Lead generation",
+    "CRM",
+    "B2B sales",
+    "negotiation",
+    "cold calling",
+    "Zoho",
+    "key accounts"
+   ]
+  },
+  "lines": [
+   {
+    "t": "A sales resume with no numbers.",
+    "do": [
+     {
+      "k": "found",
+      "n": 1,
+      "of": 8,
+      "id": "all",
+      "from": 0
+     }
+    ]
+   },
+   {
+    "t": "Achieved targets. How much?",
+    "do": [
+     {
+      "k": "circle",
+      "id": "0.1"
+     }
+    ]
+   },
+   {
+    "t": "There it is.",
+    "do": [
+     {
+      "k": "fix",
+      "text": "Hit 118% of a ₹40 lakh target",
+      "id": "0.1"
+     }
+    ]
+   },
+   {
+    "t": "Many clients? Count them.",
+    "do": [
+     {
+      "k": "fix",
+      "text": "Lead generation: 25 new accounts in 2025",
+      "id": "0.2"
+     }
+    ]
+   },
+   {
+    "t": "Follow ups. Where?",
+    "do": [
+     {
+      "k": "fix",
+      "text": "Tracked 200 leads in Zoho CRM",
+      "id": "0.3"
+     }
+    ]
+   },
+   {
+    "t": "Add what the job post asks for.",
+    "do": [
+     {
+      "k": "fix",
+      "text": "B2B sales, CRM, negotiation, cold calling",
+      "id": "1.0"
+     }
+    ]
+   },
+   {
+    "t": "Same salesman. Real proof.",
+    "do": [
+     {
+      "k": "found",
+      "n": 7,
+      "of": 8,
+      "id": "all",
+      "from": 1
+     },
+     {
+      "k": "big",
+      "text": "Find yours free. Link in bio.",
+      "after": 1700
+     }
+    ]
+   }
+  ],
+  "caption": "A sales resume without numbers is just a story\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-10",
+  "slot": "1847"
+ },
+ {
+  "id": "2027-01-10-2136-s05",
+  "studio": true,
+  "design": "twocol",
+  "tag": "Software vs you",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "name": "Karan Shah",
+   "title": "Sales Manager",
+   "left": [
+    "SKILLS",
+    "Selling  ●●●●○",
+    "Excel  ●●●○○",
+    "Hindi  ●●●●●",
+    "AWARDS",
+    "Star of the month"
+   ],
+   "right": [
+    "PROFILE",
+    "Sales Manager with 6 years",
+    "of field experience",
+    "EXPERIENCE",
+    "Area Sales Manager",
+    "Grew 3 territories"
+   ]
+  },
+  "lines": [
+   {
+    "t": "Four dots in selling. Four out of what?",
+    "do": [
+     {
+      "k": "scan",
+      "after": 500
+     }
+    ]
+   },
+   {
+    "t": "The software sees this.",
+    "do": [
+     {
+      "k": "robot",
+      "text": "Selling ? ? ? ? ?\nExcel ? ? ? ? ?\nHindi ? ? ? ? ?\nProfile Sales Manager with\n6 years Star of the month\nof field experience",
+      "dur": 2800
+     }
+    ]
+   },
+   {
+    "t": "Dots mean nothing to it. Or to a recruiter.",
+    "do": [
+     {
+      "k": "stamp",
+      "text": "Delete the dots",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "Write proof instead. Grew sales by twenty percent.",
+    "do": []
+   },
+   {
+    "t": "Do you have skill dots?",
+    "do": [
+     {
+      "k": "big",
+      "text": "Skill dots? Remove them."
+     }
+    ]
+   }
+  ],
+  "caption": "Skill dots: 4 out of what?\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-10",
+  "slot": "2136"
+ },
+ {
+  "id": "2027-01-11-0745-s08",
+  "studio": true,
+  "design": "resume",
+  "tag": "Shortlist or reject?",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "name": "Divya Menon",
+   "title": "Customer Support",
+   "sections": [
+    {
+     "h": "Experience",
+     "lines": [
+      "Support Executive, 2022 to now",
+      "Took calls and solved problems",
+      "Good with angry customers"
+     ]
+    },
+    {
+     "h": "Skills",
+     "lines": [
+      "English, Hindi, patience"
+     ]
+    }
+   ],
+   "keywords": []
+  },
+  "lines": [
+   {
+    "t": "Great at her job. Terrible resume.",
+    "do": []
+   },
+   {
+    "t": "Took calls. How many?",
+    "do": [
+     {
+      "k": "circle",
+      "id": "0.1"
+     }
+    ]
+   },
+   {
+    "t": "Eighty tickets a day is a skill.",
+    "do": [
+     {
+      "k": "fix",
+      "text": "Closed 80 tickets a day on Freshdesk",
+      "id": "0.1"
+     }
+    ]
+   },
+   {
+    "t": "Angry customers? Say the score.",
+    "do": [
+     {
+      "k": "fix",
+      "text": "Kept CSAT at 4.6 out of 5",
+      "id": "0.2"
+     }
+    ]
+   },
+   {
+    "t": "Use the words they search for.",
+    "do": [
+     {
+      "k": "fix",
+      "text": "CSAT, SLA, CRM, email and chat support",
+      "id": "1.0"
+     }
+    ]
+   },
+   {
+    "t": "Now they can find her.",
+    "do": [
+     {
+      "k": "stamp",
+      "text": "Shortlist"
+     },
+     {
+      "k": "big",
+      "text": "Tag a support hero",
+      "after": 900
+     }
+    ]
+   }
+  ],
+  "caption": "Good at your job, but your resume doesn't show it?\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-11",
+  "slot": "0745"
+ },
+ {
+  "id": "2027-01-11-1220-h13",
+  "studio": true,
+  "design": "chat",
+  "tag": "HR trap",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "who": "Interviewer"
+  },
+  "lines": [
+   {
+    "t": "Do you have any questions for us?",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "Do you have any questions for us?"
+     }
+    ]
+   },
+   {
+    "t": "You say: no, all good.",
+    "do": [
+     {
+      "k": "out",
+      "text": "No, all good"
+     }
+    ]
+   },
+   {
+    "t": "That was still part of the interview.",
+    "do": [
+     {
+      "k": "strike"
+     },
+     {
+      "k": "stamp",
+      "text": "Missed it",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "No questions sounds like no interest.",
+    "do": []
+   },
+   {
+    "t": "Ask this one. It works for any job.",
+    "do": [
+     {
+      "k": "better",
+      "text": "What would a great first 90 days look like?"
+     }
+    ]
+   },
+   {
+    "t": "Save it for your next interview",
+    "do": [
+     {
+      "k": "big",
+      "text": "Save it for your next interview"
+     }
+    ]
+   }
+  ],
+  "caption": "The last question is a test too\n\nSave this before your next HR call. Check your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2027-01-11",
+  "slot": "1220"
+ },
+ {
+  "id": "2027-01-11-1602-a07",
+  "studio": true,
+  "design": "ab",
+  "tag": "Which gets the call?",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "q": "One page or three?",
+   "items": [
+    [
+     "1 page",
+     "4 years of experience"
+    ],
+    [
+     "3 pages",
+     "4 years of experience"
+    ]
+   ]
+  },
+  "lines": [
+   {
+    "t": "One page or three? A, or B?",
+    "do": []
+   },
+   {
+    "t": "",
+    "do": [
+     {
+      "k": "timer",
+      "n": 3
+     }
+    ],
+    "hold": 2.35
+   },
+   {
+    "t": "A.",
+    "do": [
+     {
+      "k": "win",
+      "n": 0
+     }
+    ]
+   },
+   {
+    "t": "With four years of work, one page is usually enough.",
+    "do": [
+     {
+      "k": "why",
+      "text": "Short is a skill"
+     }
+    ]
+   },
+   {
+    "t": "How long is yours?",
+    "do": []
+   }
+  ],
+  "caption": "How long should your resume be?\n\nA or B? Comment before you see the answer 👇\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-11",
+  "slot": "1602"
+ },
+ {
+  "id": "2027-01-11-1904-h14",
+  "studio": true,
+  "design": "chat",
+  "tag": "HR trap",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "who": "Interviewer"
+  },
+  "lines": [
+   {
+    "t": "Why should we hire you?",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "Why should we hire you?"
+     }
+    ]
+   },
+   {
+    "t": "You say: I'm hardworking.",
+    "do": [
+     {
+      "k": "out",
+      "text": "I'm hardworking"
+     }
+    ]
+   },
+   {
+    "t": "So is everyone in the waiting room.",
+    "do": [
+     {
+      "k": "strike"
+     },
+     {
+      "k": "stamp",
+      "text": "Weak",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "Match what they asked for in the job post.",
+    "do": []
+   },
+   {
+    "t": "Their words. Your proof.",
+    "do": [
+     {
+      "k": "better",
+      "text": "Your job post says SQL and vendor reports. I've done both for 3 years."
+     }
+    ]
+   },
+   {
+    "t": "How would you answer?",
+    "do": [
+     {
+      "k": "big",
+      "text": "How would you answer?"
+     }
+    ]
+   }
+  ],
+  "caption": "\"I'm hardworking\" is not a reason to hire you\n\nSave this before your next HR call. Check your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2027-01-11",
+  "slot": "1904"
+ },
+ {
+  "id": "2027-01-11-2106-j04",
+  "studio": true,
+  "design": "count",
+  "tag": "Job hunt truth",
+  "lang": "hi",
+  "mood": "calm",
+  "data": {
+   "unit": "Rejections",
+   "cols": [
+    [
+     "apps",
+     "Applied"
+    ],
+    [
+     "int",
+     "Interviews"
+    ],
+    [
+     "calls",
+     "Offers"
+    ]
+   ]
+  },
+  "lines": [
+   {
+    "t": "23 baar reject.",
+    "say": "तेईस बार reject.",
+    "do": [
+     {
+      "k": "day",
+      "n": 23,
+      "apps": 140,
+      "int": 9,
+      "calls": 0
+     }
+    ]
+   },
+   {
+    "t": "Har baar laga, main hi kharab hoon.",
+    "say": "हर बार लगा, मैं ही ख़राब हूँ।",
+    "do": [
+     {
+      "k": "change",
+      "text": "\"Maybe it's me\"",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "Phir ek haan aaya.",
+    "say": "फिर एक हाँ आया।",
+    "do": [
+     {
+      "k": "day",
+      "n": 23,
+      "apps": 146,
+      "int": 11,
+      "calls": 1
+     }
+    ]
+   },
+   {
+    "t": "Bas ek hi chahiye tha.",
+    "say": "बस एक ही चाहिए था।",
+    "do": [
+     {
+      "k": "change",
+      "text": "You only need one yes"
+     }
+    ]
+   },
+   {
+    "t": "Kisi ko bhejo jo thak gaya hai.",
+    "say": "किसी को भेजो जो थक गया है।",
+    "do": [
+     {
+      "k": "big",
+      "text": "Bas ek haan chahiye"
+     }
+    ]
+   }
+  ],
+  "caption": "23 rejections. 1 yes.\n\nSend this to someone who needs it today.\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#JobHunt #JobSearchIndia #CorporateIndia #Naukri #ATSaathi",
+  "date": "2027-01-11",
+  "slot": "2106"
+ },
+ {
+  "id": "2027-01-12-0802-h15",
+  "studio": true,
+  "design": "chat",
+  "tag": "HR trap",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "who": "Interviewer"
+  },
+  "lines": [
+   {
+    "t": "There's an 8 month gap here?",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "There's an 8 month gap here?"
+     }
+    ]
+   },
+   {
+    "t": "You look down, and say: personal reasons.",
+    "do": [
+     {
+      "k": "out",
+      "text": "Personal reasons…"
+     }
+    ]
+   },
+   {
+    "t": "Now they imagine the worst.",
+    "do": [
+     {
+      "k": "strike"
+     },
+     {
+      "k": "stamp",
+      "text": "Vague",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "A gap is normal. Hiding it is not.",
+    "do": []
+   },
+   {
+    "t": "Reason. What you did. Ready now.",
+    "do": [
+     {
+      "k": "better",
+      "text": "I took 8 months for family, finished a SQL course, and I'm ready."
+     }
+    ]
+   },
+   {
+    "t": "Send this to someone with a gap",
+    "do": [
+     {
+      "k": "big",
+      "text": "Send this to someone with a gap"
+     }
+    ]
+   }
+  ],
+  "caption": "How to explain a career gap in one line\n\nSave this before your next HR call. Check your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2027-01-12",
+  "slot": "0802"
+ },
+ {
+  "id": "2027-01-12-1237-a08",
+  "studio": true,
+  "design": "ab",
+  "tag": "Which gets the call?",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "q": "Which job title gets found?",
+   "items": [
+    "Associate Level 2",
+    "Data Analyst (Associate Level 2)"
+   ]
+  },
+  "lines": [
+   {
+    "t": "Which job title gets found? A, or B?",
+    "do": []
+   },
+   {
+    "t": "",
+    "do": [
+     {
+      "k": "timer",
+      "n": 3
+     }
+    ],
+    "hold": 2.35
+   },
+   {
+    "t": "B.",
+    "do": [
+     {
+      "k": "win",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "t": "Internal titles mean nothing outside your company.",
+    "do": [
+     {
+      "k": "why",
+      "text": "Use the name people search"
+     }
+    ]
+   },
+   {
+    "t": "What's your real title?",
+    "do": []
+   }
+  ],
+  "caption": "Your job title may be hiding you\n\nA or B? Comment before you see the answer 👇\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-12",
+  "slot": "1237"
+ },
+ {
+  "id": "2027-01-12-1532-h16",
+  "studio": true,
+  "design": "chat",
+  "tag": "HR trap",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "who": "HR"
+  },
+  "lines": [
+   {
+    "t": "The salary is fixed. No negotiation.",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "The salary is fixed. No negotiation."
+     }
+    ]
+   },
+   {
+    "t": "And you say okay.",
+    "do": [
+     {
+      "k": "out",
+      "text": "Oh, okay…"
+     }
+    ]
+   },
+   {
+    "t": "Salary may be fixed. The offer isn't.",
+    "do": [
+     {
+      "k": "strike"
+     },
+     {
+      "k": "stamp",
+      "text": "Not over",
+      "good": false
+     }
+    ]
+   },
+   {
+    "t": "There is more than one number in it.",
+    "do": []
+   },
+   {
+    "t": "Ask for a bonus, or an early review.",
+    "do": [
+     {
+      "k": "better",
+      "text": "Understood. Could we look at a joining bonus, or a 6 month review?"
+     }
+    ]
+   },
+   {
+    "t": "Did you know you could ask?",
+    "do": [
+     {
+      "k": "big",
+      "text": "Did you know you could ask?"
+     }
+    ]
+   }
+  ],
+  "caption": "When they say the salary is fixed, ask this\n\nSave this before your next HR call. Check your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2027-01-12",
+  "slot": "1532"
+ },
+ {
+  "id": "2027-01-12-1834-f04",
+  "studio": true,
+  "design": "filter",
+  "tag": "Inside the recruiter's screen",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "role": "Java Developer",
+   "total": 421,
+   "rows": [
+    {
+     "name": "Tarun",
+     "skills": "Java, Spring Boot, AWS"
+    },
+    {
+     "name": "You",
+     "skills": "Java, Spring Boot, AWS",
+     "you": true
+    },
+    {
+     "name": "Isha",
+     "skills": "Java",
+     "out": 1
+    },
+    {
+     "name": "Rohit",
+     "skills": "Java, Spring",
+     "out": 2
+    },
+    {
+     "name": "Zoya",
+     "skills": "Python",
+     "out": 1
+    }
+   ]
+  },
+  "lines": [
+   {
+    "t": "Four hundred people applied. So did you.",
+    "do": []
+   },
+   {
+    "t": "Filter one. Spring Boot.",
+    "do": [
+     {
+      "k": "filter",
+      "text": "Java + Spring",
+      "left": 130
+     }
+    ]
+   },
+   {
+    "t": "Still here.",
+    "do": []
+   },
+   {
+    "t": "Filter two. A W S.",
+    "do": [
+     {
+      "k": "filter",
+      "text": "Java + Spring Boot + AWS",
+      "left": 16
+     }
+    ]
+   },
+   {
+    "t": "Still here. Because you wrote the exact words.",
+    "do": [
+     {
+      "k": "stamp",
+      "text": "In the top 16"
+     }
+    ]
+   },
+   {
+    "t": "Would you survive the filter?",
+    "do": [
+     {
+      "k": "big",
+      "text": "Would you survive?"
+     }
+    ]
+   }
+  ],
+  "caption": "421 applied. 16 left. You're one of them.\n\nExample screen with invented people. Real systems differ.\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-12",
+  "slot": "1834"
+ },
+ {
+  "id": "2027-01-12-2123-r01",
+  "studio": true,
+  "design": "chat",
+  "tag": "HR translator",
+  "lang": "hi",
+  "mood": "light",
+  "data": {
+   "who": "HR"
+  },
+  "lines": [
+   {
+    "t": "We'll get back to you.",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "We'll get back to you."
+     }
+    ]
+   },
+   {
+    "t": "Shayad nahi.",
+    "say": "शायद नहीं।",
+    "do": [
+     {
+      "k": "means",
+      "text": "Shayad nahi."
+     }
+    ]
+   },
+   {
+    "t": "Your profile is on hold.",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "Your profile is on hold."
+     }
+    ]
+   },
+   {
+    "t": "Pehle kisi aur se baat chal rahi hai.",
+    "say": "पहले किसी और से बात चल रही है।",
+    "do": [
+     {
+      "k": "means",
+      "text": "Pehle kisi aur se baat chal rahi hai."
+     }
+    ]
+   },
+   {
+    "t": "We'll keep your resume on file.",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "We'll keep your resume on file."
+     }
+    ]
+   },
+   {
+    "t": "Folder kabhi khulega nahi.",
+    "say": "Folder कभी खुलेगा नहीं।",
+    "do": [
+     {
+      "k": "means",
+      "text": "Folder kabhi khulega nahi."
+     }
+    ]
+   },
+   {
+    "t": "5 din baad follow-up karo",
+    "say": "पाँच दिन बाद follow up करो।",
+    "do": [
+     {
+      "k": "big",
+      "text": "5 din baad follow-up karo"
+     }
+    ]
+   }
+  ],
+  "caption": "What HR says vs what it often means\n\nJust for fun, mostly. Which one have you heard? 👇\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2027-01-12",
+  "slot": "2123"
+ },
+ {
+  "id": "2027-01-13-0819-o04",
+  "studio": true,
+  "design": "offer",
+  "tag": "Offer detective",
+  "lang": "hi",
+  "mood": "tense",
+  "data": {
+   "title": "Two 12 LPA offers",
+   "label": "Offer B, per year",
+   "total": 1200000,
+   "rows": [
+    [
+     "Variable pay, 30%",
+     360000
+    ],
+    [
+     "Retention bonus",
+     100000
+    ],
+    [
+     "Employer PF",
+     72000
+    ]
+   ]
+  },
+  "lines": [
+   {
+    "t": "Do offer. Dono 12 lakh. Same hai?",
+    "say": "दो offer. दोनों बारह लाख। Same है?",
+    "do": [],
+    "hold": 1.5
+   },
+   {
+    "t": "Isme 30% variable hai.",
+    "say": "इसमें thirty percent variable है।",
+    "do": [
+     {
+      "k": "cut",
+      "i": 0
+     }
+    ]
+   },
+   {
+    "t": "Bonus, agar ek saal ruke toh.",
+    "say": "Bonus, अगर एक साल रुके तो।",
+    "do": [
+     {
+      "k": "cut",
+      "i": 1
+     }
+    ]
+   },
+   {
+    "t": "Aur employer PF.",
+    "say": "और employer P F.",
+    "do": [
+     {
+      "k": "cut",
+      "i": 2
+     }
+    ]
+   },
+   {
+    "t": "Bacha 55,700 mahina. Tax se pehle.",
+    "say": "बचा, पचपन हज़ार सात सौ महीना। Tax से पहले।",
+    "do": [
+     {
+      "k": "total",
+      "label": "Per month, about",
+      "value": 55700
+     }
+    ]
+   },
+   {
+    "t": "CTC nahi, monthly compare karo",
+    "say": "C T C नहीं, monthly compare करो।",
+    "do": [
+     {
+      "k": "big",
+      "text": "CTC nahi, monthly compare karo"
+     }
+    ]
+   }
+  ],
+  "caption": "Two ₹12 LPA offers can be very different\n\nWorked example, before income tax. Your split can differ, so ask HR for the monthly breakup.\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2027-01-13",
+  "slot": "0819"
+ },
+ {
+  "id": "2027-01-13-1207-p04",
+  "studio": true,
+  "design": "rapid",
+  "tag": "Shortlist or reject?",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "cards": [
+    [
+     "Tarun Gill",
+     "Java Developer, 4 years",
+     "Spring Boot, AWS"
+    ],
+    [
+     "Lata Shah",
+     "Manager",
+     "Handled various things"
+    ],
+    [
+     "Nikhil Das",
+     "Fresher, Mechanical",
+     "Built a solar cooler, ₹1,800"
+    ],
+    [
+     "Meera Nair",
+     "10 years of experience",
+     "In many industries"
+    ]
+   ]
+  },
+  "lines": [
+   {
+    "t": "Shortlist or reject? Four resumes.",
+    "do": [
+     {
+      "k": "card",
+      "i": 0
+     }
+    ],
+    "hold": 1.4
+   },
+   {
+    "t": "Shortlist. The exact words.",
+    "do": [
+     {
+      "k": "verdict",
+      "ok": true,
+      "why": "Exact words"
+     }
+    ]
+   },
+   {
+    "t": "Next.",
+    "do": [
+     {
+      "k": "card",
+      "i": 1
+     }
+    ],
+    "hold": 1.25
+   },
+   {
+    "t": "Reject. Various what?",
+    "do": [
+     {
+      "k": "verdict",
+      "ok": false,
+      "why": "Various what?"
+     }
+    ]
+   },
+   {
+    "t": "Next.",
+    "do": [
+     {
+      "k": "card",
+      "i": 2
+     }
+    ],
+    "hold": 1.25
+   },
+   {
+    "t": "Shortlist. He built something.",
+    "do": [
+     {
+      "k": "verdict",
+      "ok": true,
+      "why": "He built something"
+     }
+    ]
+   },
+   {
+    "t": "Next.",
+    "do": [
+     {
+      "k": "card",
+      "i": 3
+     }
+    ],
+    "hold": 1.25
+   },
+   {
+    "t": "Reject. Which industries?",
+    "do": [
+     {
+      "k": "verdict",
+      "ok": false,
+      "why": "Which ones?"
+     }
+    ]
+   },
+   {
+    "t": "Now check your own top line.",
+    "do": []
+   }
+  ],
+  "caption": "Would you shortlist these 4?\n\nHow many did you get right? 👇\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-13",
+  "slot": "1207"
+ },
+ {
+  "id": "2027-01-13-1549-r02",
+  "studio": true,
+  "design": "chat",
+  "tag": "HR translator",
+  "lang": "hi",
+  "mood": "light",
+  "data": {
+   "who": "Job post"
+  },
+  "lines": [
+   {
+    "t": "Fast-paced environment",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "Fast-paced environment"
+     }
+    ]
+   },
+   {
+    "t": "Kaam zyada, log kam.",
+    "say": "काम ज़्यादा, लोग कम।",
+    "do": [
+     {
+      "k": "means",
+      "text": "Kaam zyada, log kam."
+     }
+    ]
+   },
+   {
+    "t": "We are like a family",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "We are like a family"
+     }
+    ]
+   },
+   {
+    "t": "Chhutti maangna mushkil hai.",
+    "say": "छुट्टी माँगना मुश्किल है।",
+    "do": [
+     {
+      "k": "means",
+      "text": "Chhutti maangna mushkil hai."
+     }
+    ]
+   },
+   {
+    "t": "Competitive salary",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "Competitive salary"
+     }
+    ]
+   },
+   {
+    "t": "Number abhi nahi batayenge.",
+    "say": "Number अभी नहीं बताएँगे।",
+    "do": [
+     {
+      "k": "means",
+      "text": "Number abhi nahi batayenge."
+     }
+    ]
+   },
+   {
+    "t": "Aapki company mein kaunsa?",
+    "say": "आपकी company में कौन सा?",
+    "do": [
+     {
+      "k": "big",
+      "text": "Aapki company mein kaunsa?"
+     }
+    ]
+   }
+  ],
+  "caption": "How to read a job post in 2027\n\nJust for fun, mostly. Which one have you heard? 👇\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2027-01-13",
+  "slot": "1549"
+ },
+ {
+  "id": "2027-01-13-1851-a09",
+  "studio": true,
+  "design": "ab",
+  "tag": "Which gets the call?",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "q": "Which one can the software read?",
+   "items": [
+    [
+     "Skills shown as icons",
+     "and a progress bar"
+    ],
+    [
+     "Skills",
+     "Excel, SQL, Python"
+    ]
+   ]
+  },
+  "lines": [
+   {
+    "t": "Which one can the software read? A, or B?",
+    "do": []
+   },
+   {
+    "t": "",
+    "do": [
+     {
+      "k": "timer",
+      "n": 3
+     }
+    ],
+    "hold": 2.35
+   },
+   {
+    "t": "B.",
+    "do": [
+     {
+      "k": "win",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "t": "Icons are pictures. Some software just skips them.",
+    "do": [
+     {
+      "k": "why",
+      "text": "Plain text wins"
+     }
+    ]
+   },
+   {
+    "t": "Plain is safe.",
+    "do": []
+   }
+  ],
+  "caption": "Icons look nice. Text gets read.\n\nA or B? Comment before you see the answer 👇\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-13",
+  "slot": "1851"
+ },
+ {
+  "id": "2027-01-13-2140-j05",
+  "studio": true,
+  "design": "count",
+  "tag": "Job hunt truth",
+  "lang": "hi",
+  "mood": "light",
+  "data": {
+   "unit": "Minutes",
+   "cols": [
+    [
+     "old",
+     "Matches before"
+    ],
+    [
+     "new",
+     "Matches now"
+    ]
+   ]
+  },
+  "lines": [
+   {
+    "t": "Resume theek karne mein kitna time?",
+    "say": "Resume ठीक करने में कितना time?",
+    "do": [
+     {
+      "k": "day",
+      "n": 0,
+      "old": 2,
+      "new": 2
+     }
+    ]
+   },
+   {
+    "t": "Paanch minute: JD padho.",
+    "say": "पाँच minute, J D पढ़ो।",
+    "do": [
+     {
+      "k": "day",
+      "n": 5,
+      "old": 2,
+      "new": 2
+     },
+     {
+      "k": "change",
+      "text": "Mark the tools they ask for"
+     }
+    ]
+   },
+   {
+    "t": "Das minute: apni lines badlo.",
+    "say": "दस minute, अपनी lines बदलो।",
+    "do": [
+     {
+      "k": "day",
+      "n": 15,
+      "old": 2,
+      "new": 5
+     },
+     {
+      "k": "change",
+      "text": "Use their words, only if true"
+     }
+    ]
+   },
+   {
+    "t": "Paanch minute: number jodo.",
+    "say": "पाँच minute, number जोड़ो।",
+    "do": [
+     {
+      "k": "day",
+      "n": 20,
+      "old": 2,
+      "new": 6
+     },
+     {
+      "k": "change",
+      "text": "Add one number per job"
+     }
+    ]
+   },
+   {
+    "t": "Bees minute. Har achhi job ke liye.",
+    "say": "बीस minute. हर अच्छी job के लिए।",
+    "do": [
+     {
+      "k": "big",
+      "text": "Aaj raat 20 minute nikaalo"
+     }
+    ]
+   }
+  ],
+  "caption": "20 minutes that beat 50 Easy Applies\n\nSend this to someone who needs it today.\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#JobHunt #JobSearchIndia #CorporateIndia #Naukri #ATSaathi",
+  "date": "2027-01-13",
+  "slot": "2140"
+ },
+ {
+  "id": "2027-01-14-0749-r03",
+  "studio": true,
+  "design": "chat",
+  "tag": "HR translator",
+  "lang": "hi",
+  "mood": "light",
+  "data": {
+   "who": "Recruiter"
+  },
+  "lines": [
+   {
+    "t": "Attractive incentives!",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "Attractive incentives!"
+     }
+    ]
+   },
+   {
+    "t": "Fixed salary kam hai.",
+    "say": "Fixed salary कम है।",
+    "do": [
+     {
+      "k": "means",
+      "text": "Fixed salary kam hai."
+     }
+    ]
+   },
+   {
+    "t": "Flexible timings",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "Flexible timings"
+     }
+    ]
+   },
+   {
+    "t": "Raat ki call bhi flexible hai.",
+    "say": "रात की call भी flexible है।",
+    "do": [
+     {
+      "k": "means",
+      "text": "Raat ki call bhi flexible hai."
+     }
+    ]
+   },
+   {
+    "t": "Great learning opportunity",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "Great learning opportunity"
+     }
+    ]
+   },
+   {
+    "t": "Hike ki baat baad mein.",
+    "say": "Hike की बात बाद में।",
+    "do": [
+     {
+      "k": "means",
+      "text": "Hike ki baat baad mein."
+     }
+    ]
+   },
+   {
+    "t": "Offer mein yeh likha tha?",
+    "say": "Offer में यह लिखा था?",
+    "do": [
+     {
+      "k": "big",
+      "text": "Offer mein yeh likha tha?"
+     }
+    ]
+   }
+  ],
+  "caption": "Offer call translator\n\nJust for fun, mostly. Which one have you heard? 👇\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2027-01-14",
+  "slot": "0749"
+ },
+ {
+  "id": "2027-01-14-1224-a10",
+  "studio": true,
+  "design": "ab",
+  "tag": "Which gets a reply?",
+  "lang": "en",
+  "mood": "tense",
+  "data": {
+   "q": "Which message gets a reply?",
+   "items": [
+    "Hi sir, any job for me?",
+    "Hi Meera, I saw your Data Analyst post. I've done SQL for 3 years. Can I send my resume?"
+   ]
+  },
+  "lines": [
+   {
+    "t": "Which message gets a reply? A, or B?",
+    "do": []
+   },
+   {
+    "t": "",
+    "do": [
+     {
+      "k": "timer",
+      "n": 3
+     }
+    ],
+    "hold": 2.35
+   },
+   {
+    "t": "B.",
+    "do": [
+     {
+      "k": "win",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "t": "Make it easy to say yes.",
+    "do": [
+     {
+      "k": "why",
+      "text": "Role + proof + one question"
+     }
+    ]
+   },
+   {
+    "t": "Save this message.",
+    "do": []
+   }
+  ],
+  "caption": "The LinkedIn message that gets a reply\n\nA or B? Comment before you see the answer 👇\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi",
+  "date": "2027-01-14",
+  "slot": "1224"
+ },
+ {
+  "id": "2027-01-14-1606-r04",
+  "studio": true,
+  "design": "chat",
+  "tag": "HR translator",
+  "lang": "hi",
+  "mood": "light",
+  "data": {
+   "who": "Interviewer"
+  },
+  "lines": [
+   {
+    "t": "Can you join immediately?",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "Can you join immediately?"
+     }
+    ]
+   },
+   {
+    "t": "Koi kal hi chhod ke gaya hai.",
+    "say": "कोई कल ही छोड़ के गया है।",
+    "do": [
+     {
+      "k": "means",
+      "text": "Koi kal hi chhod ke gaya hai."
+     }
+    ]
+   },
+   {
+    "t": "Can you handle pressure?",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "Can you handle pressure?"
+     }
+    ]
+   },
+   {
+    "t": "Pressure aane wala hai.",
+    "say": "Pressure आने वाला है।",
+    "do": [
+     {
+      "k": "means",
+      "text": "Pressure aane wala hai."
+     }
+    ]
+   },
+   {
+    "t": "Are you okay with shifts?",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "Are you okay with shifts?"
+     }
+    ]
+   },
+   {
+    "t": "Night shift pakki.",
+    "say": "Night shift पक्की।",
+    "do": [
+     {
+      "k": "means",
+      "text": "Night shift pakki."
+     }
+    ]
+   },
+   {
+    "t": "Poocho: pichla banda kyun gaya?",
+    "say": "पूछो, पिछला बंदा क्यों गया?",
+    "do": [
+     {
+      "k": "big",
+      "text": "Poocho: pichla banda kyun gaya?"
+     }
+    ]
+   }
+  ],
+  "caption": "Interview questions that are really hints\n\nJust for fun, mostly. Which one have you heard? 👇\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2027-01-14",
+  "slot": "1606"
+ },
+ {
+  "id": "2027-01-14-1908-r05",
+  "studio": true,
+  "design": "chat",
+  "tag": "HR translator",
+  "lang": "hi",
+  "mood": "light",
+  "data": {
+   "who": "Recruiter"
+  },
+  "lines": [
+   {
+    "t": "Just a quick call",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "Just a quick call"
+     }
+    ]
+   },
+   {
+    "t": "Pachaas minute.",
+    "say": "पचास minute.",
+    "do": [
+     {
+      "k": "means",
+      "text": "Pachaas minute."
+     }
+    ]
+   },
+   {
+    "t": "One small task before the interview",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "One small task before the interview"
+     }
+    ]
+   },
+   {
+    "t": "Do din ka free kaam.",
+    "say": "दो दिन का free काम।",
+    "do": [
+     {
+      "k": "means",
+      "text": "Do din ka free kaam."
+     }
+    ]
+   },
+   {
+    "t": "Only one more round",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "Only one more round"
+     }
+    ]
+   },
+   {
+    "t": "Teen aur baaki hain.",
+    "say": "तीन और बाकी हैं।",
+    "do": [
+     {
+      "k": "means",
+      "text": "Teen aur baaki hain."
+     }
+    ]
+   },
+   {
+    "t": "Kitne round diye the?",
+    "say": "कितने round दिए थे?",
+    "do": [
+     {
+      "k": "big",
+      "text": "Kitne round diye the?"
+     }
+    ]
+   }
+  ],
+  "caption": "The interview process, translated\n\nJust for fun, mostly. Which one have you heard? 👇\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2027-01-14",
+  "slot": "1908"
+ },
+ {
+  "id": "2027-01-14-2110-r06",
+  "studio": true,
+  "design": "chat",
+  "tag": "HR translator",
+  "lang": "hi",
+  "mood": "light",
+  "data": {
+   "who": "Your resume"
+  },
+  "lines": [
+   {
+    "t": "Hardworking",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "Hardworking"
+     }
+    ]
+   },
+   {
+    "t": "Sab yahi likhte hain.",
+    "say": "सब यही लिखते हैं।",
+    "do": [
+     {
+      "k": "means",
+      "text": "Sab yahi likhte hain."
+     }
+    ]
+   },
+   {
+    "t": "Team player",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "Team player"
+     }
+    ]
+   },
+   {
+    "t": "Proof kahan hai?",
+    "say": "Proof कहाँ है?",
+    "do": [
+     {
+      "k": "means",
+      "text": "Proof kahan hai?"
+     }
+    ]
+   },
+   {
+    "t": "Good communication skills",
+    "who": "ask",
+    "do": [
+     {
+      "k": "in",
+      "text": "Good communication skills"
+     }
+    ]
+   },
+   {
+    "t": "Aur ek spelling mistake.",
+    "say": "और एक spelling mistake.",
+    "do": [
+     {
+      "k": "means",
+      "text": "Aur ek spelling mistake."
+     }
+    ]
+   },
+   {
+    "t": "Shabd nahi, kaam likho",
+    "say": "शब्द नहीं, काम लिखो।",
+    "do": [
+     {
+      "k": "big",
+      "text": "Shabd nahi, kaam likho"
+     }
+    ]
+   }
+  ],
+  "caption": "What a recruiter thinks when your resume says this\n\nJust for fun, mostly. Which one have you heard? 👇\n\nCheck your resume free: atsaathi.com (link in bio)\n\n#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi",
+  "date": "2027-01-14",
+  "slot": "2110"
+ }
+]

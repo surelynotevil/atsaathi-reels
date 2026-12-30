@@ -3,6 +3,7 @@ auto_bank.py, so the channel never runs out as the date moves on. Written script
 
 Everything follows from the date alone: the same day always gives the same Reels, on any computer, however far ahead it is asked.
 python tools/auto.py list 2027-01-15 20    -> {id: [date, time, hash]}   (what TRIDENT's plan reads)
+python tools/auto.py mis 2027-01-01 20     -> the MIS series: which one, on which day and in whose place
 python tools/auto.py show 2027-01-15       -> the day's scripts
 A made Reel stays as it is when the bank changes; raise VERSION to make every waiting automatic Reel again.
 """
@@ -12,18 +13,25 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import auto_bank as B
 import studio
 
-VERSION = 1
+VERSION = 2
 START = "2027-01-15"        # the written scripts end on 14 Jan
 ENCORE_FROM = "2027-02-12"  # the best-known written Reels may come back from here, at least 4 weeks after they first ran
 PER_DAY = 5
 GAP, EARLIEST, LATEST = 120, 7 * 60, 23 * 60 + 30   # the same rules as TRIDENT's random times
 FREE = "Check your resume free: atsaathi.com (link in bio)"
 TAGS = {"hr": "#HRInterview #SalaryNegotiation #JobSearchIndia #CorporateLife #ATSaathi", "resume": "#ResumeTips #ATSResume #JobSearchIndia #Freshers #ATSaathi"}
-# Monday to Sunday; one HR trap, one before-and-after and one A or B every day, the rest in turn
-WEEK = [("trap", "resume", "ab", "filter", "offer"), ("trap", "ab", "translate", "resume", "rapid"), ("trap", "filter", "resume", "ab", "encore"),
-        ("trap", "ab", "translate", "filter", "resume"), ("trap", "resume", "offer", "ab", "filter"), ("trap", "ab", "rapid", "resume", "translate"),
-        ("trap", "filter", "encore", "ab", "resume")]
-ENCORES = ["j01", "s04", "a10", "j02", "s09", "a05", "j03", "s05", "a04", "o03", "j05", "s01", "a07", "o04", "s03", "a09", "s06", "a03"]
+# Monday to Sunday: an HR trap, two others in turn and two of the MIS series (Excel; merged in by Amit, 31 Dec 2026) every day
+MIS = ("mis", "mis")
+WEEK = [("trap", "resume", "offer", *MIS), ("trap", "ab", "translate", *MIS), ("trap", "resume", "filter", *MIS), ("trap", "ab", "encore", *MIS),
+        ("trap", "resume", "rapid", *MIS), ("trap", "ab", "filter", *MIS), ("trap", "resume", "ab", *MIS)]
+ENCORES = ["j01", "s04", "a01", "j03", "s09", "p01", "o03", "s05", "a02", "j05", "s01", "o04", "r03", "s02", "f01", "j04", "r04", "o01"]
+# The MIS series starts before the written plan ends: on these days it takes the place (and time) of two Reels already waiting.
+# To 4 Jan those are first-style ones and are dropped; the rest are kept and run from 15 Jan, one a day (LATER).
+MIS_SWAP = {**{f"2027-01-{d:02d}": (f"2027-01-{d:02d}-0847", f"2027-01-{d:02d}-1847") for d in range(1, 5)},
+            "2027-01-05": ("s06", "s03"), "2027-01-06": ("a03", "j02"), "2027-01-07": ("p02", "o02"), "2027-01-08": ("a04", "a05"), "2027-01-09": ("a06", "f03"),
+            "2027-01-10": ("p03", "s07"), "2027-01-11": ("s08", "a07"), "2027-01-12": ("a08", "f04"), "2027-01-13": ("r02", "a09"), "2027-01-14": ("a10", "r05")}
+LATER = [c for d, two in sorted(MIS_SWAP.items()) if d >= "2027-01-05" for c in two]
+MIS_FIRST = 2 * len(MIS_SWAP)   # how many of the series have run before START
 
 
 def A(k, text=None, **x): return dict(k=k, **({"text": text} if text else {}), **x)
@@ -101,6 +109,16 @@ def s_encore(n, rng):
     k, r = n % len(ENCORES), n // len(ENCORES)
     src = written().get(ENCORES[k])
     return (ENCORES[k], rerun(src, r + 1)) if src else s_ab(n + 36, rng)
+
+
+def s_later(n, rng):
+    """A written Reel that gave its place to the MIS series: it has never run, so its caption stays as written."""
+    src = written().get(LATER[n]) if n < len(LATER) else None
+    return (LATER[n], {k: v for k, v in src.items() if k not in ("id", "date", "slot")}) if src else s_ab(n + 72, rng)
+
+
+def s_mis(n, rng):
+    return f"mis{MIS_FIRST + n}", dict(mis=MIS_FIRST + n, design="mis", tag="MIS series", lang="en", lines=[], data={}, caption=f"MIS series {MIS_FIRST + n}")
 
 
 def s_translate(n, rng):
@@ -210,13 +228,14 @@ def s_rapid(n, rng):
     return f"q{n + 1}", reel("rapid", "Shortlist or reject?", "en", "tense", dict(cards=[c[0] for c, _ in pick]), lines + [L(B.RAPID_ENDS[n % 4])], again(B.RAPID_CAPS[n % 4].format(n=n + 1, bad=bad), r if n % 4 > 1 else 0), "resume", "How many did you get right? 👇\n\n" + FREE)
 
 
-SERIES = {"trap": s_trap, "resume": s_resume, "ab": s_ab, "filter": s_filter, "offer": s_offer, "translate": s_translate, "rapid": s_rapid, "encore": s_encore}
+SERIES = {"trap": s_trap, "resume": s_resume, "ab": s_ab, "filter": s_filter, "offer": s_offer, "translate": s_translate, "rapid": s_rapid, "encore": s_encore, "later": s_later, "mis": s_mis}
 
 
 # ---------- the calendar ----------
 def menu(d):
     """The day's five series, in the order they are posted."""
     m = [("ab" if x == "encore" and d.isoformat() < ENCORE_FROM else x) for x in WEEK[d.weekday()]]
+    if 0 <= (d - datetime.date.fromisoformat(START)).days < len(LATER): m[2] = "later"
     random.Random(f"order|{d}").shuffle(m)
     return m
 
@@ -256,6 +275,17 @@ def days(start, n):
     return [r for i in range(n) for r in day((d0 + datetime.timedelta(days=i)).isoformat())]
 
 
+def mis_days(start, n):
+    """The MIS series (drawn by ops-dashboard/excellab, engine/mis.py): [{date, n, swap: id of the Reel it replaces} or {date, n, slot, id}]."""
+    d0, out, ids = datetime.date.fromisoformat(start), [], {r["id"].rsplit("-", 1)[1]: r["id"] for r in studio.load()}
+    for i in range(n):
+        date = (d0 + datetime.timedelta(days=i)).isoformat()
+        if date in MIS_SWAP:
+            first = 2 * sorted(MIS_SWAP).index(date)
+            out += [dict(date=date, n=first + k, swap=ids.get(c, c)) for k, c in enumerate(MIS_SWAP[date])]
+    return out + [dict(date=r["date"], n=r["mis"], slot=r["slot"], id=r["id"]) for r in days(start, n) if "mis" in r]
+
+
 def by_ids(ids):
     return [r for d in sorted({i[:10] for i in ids if "-auto" in i}) for r in day(d) if r["id"] in ids]
 
@@ -267,6 +297,8 @@ def reel_hash(r):
 if __name__ == "__main__":
     if sys.argv[1] == "list":
         print(json.dumps({r["id"]: [r["date"], r["slot"], reel_hash(r)] for r in days(sys.argv[2], int(sys.argv[3]))}))
+    elif sys.argv[1] == "mis":
+        print(json.dumps(mis_days(sys.argv[2], int(sys.argv[3]))))
     else:
         sys.stdout.reconfigure(encoding="utf-8")
         print(json.dumps(day(sys.argv[2]), ensure_ascii=False, indent=1))

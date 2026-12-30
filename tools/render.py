@@ -60,7 +60,7 @@ def main():
     else:
         d0 = datetime.date.fromisoformat(a.start)
         days = {(d0 + datetime.timedelta(days=i)).isoformat() for i in range(a.days)}
-        todo = [r for r in reels + auto.days(a.start, a.days) if r["date"] in days]
+        todo = [r for r in reels + auto.days(a.start, a.days) if r["date"] in days and "mis" not in r]
     # MANIFEST: the hosted manifest; a Reel whose script and renderer haven't changed is not rendered again
     code = code_hash()
     studio_hash = lambda r: auto.reel_hash(r) if r.get("auto") else studio.reel_hash(r)

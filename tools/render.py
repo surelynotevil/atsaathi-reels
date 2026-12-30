@@ -11,6 +11,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import voice
 import studio
+import auto
 
 CTA = "Check your resume for free at atsaathi.com. Link in bio."
 
@@ -54,18 +55,20 @@ def main():
     reels = load() + studio.load()   # studio = the new style (content/studio.json), rendered from motion/src2
     if a.ids:
         want = set(a.ids.split(","))
+        reels += auto.by_ids(want)   # automatic Reels (from 15 Jan 2027): written on the spot from tools/auto_bank.py
         todo = [r for r in reels if r["id"] in want]
     else:
         d0 = datetime.date.fromisoformat(a.start)
         days = {(d0 + datetime.timedelta(days=i)).isoformat() for i in range(a.days)}
-        todo = [r for r in reels if r["date"] in days]
+        todo = [r for r in reels + auto.days(a.start, a.days) if r["date"] in days]
     # MANIFEST: the hosted manifest; a Reel whose script and renderer haven't changed is not rendered again
     code = code_hash()
+    studio_hash = lambda r: auto.reel_hash(r) if r.get("auto") else studio.reel_hash(r)
     done = {}
     mf = os.environ.get("MANIFEST", "")
     if mf and os.path.exists(mf):
         done = {m["id"]: m.get("hash") for m in json.load(open(mf, encoding="utf-8")).get("items", [])}
-    todo = [r for r in todo if done.get(r["id"]) != (studio.reel_hash(r) if r.get("studio") else reel_hash(r, code))]
+    todo = [r for r in todo if done.get(r["id"]) != (studio_hash(r) if r.get("studio") else reel_hash(r, code))]
     if not todo:
         print("nothing to render"); return
     os.makedirs(os.path.join(ROOT, "out"), exist_ok=True)
@@ -77,7 +80,7 @@ def main():
             jobs.append({"id": r["id"], "props": p, "out": f"../out/{r['id']}.mp4", "cover": f"../out/{r['id']}.jpg", "entry": "src2/index.tsx",
                          "coverFrame": p["durationMs"] / 1000 * 30 * r.get("cover_at", 0.3)})
             made.append({"id": r["id"], "date": r["date"], "slot": r["slot"], "design": r["design"], "caption": r["caption"],
-                         "seconds": round(p["durationMs"] / 1000, 1), "hash": studio.reel_hash(r)})
+                         "seconds": round(p["durationMs"] / 1000, 1), "hash": studio_hash(r)})
             print(f"voice ready: {r['id']} ({p['durationMs'] / 1000:.1f}s)")
             continue
         p = props_for(r)
